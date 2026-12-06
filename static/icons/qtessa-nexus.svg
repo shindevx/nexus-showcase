@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="QTessa Nexus Icon - Final">
+  <title>QTessa Nexus final icon - Claude layout, Gemini metal</title>
+  <defs>
+    <!-- Double gold bezel with inlaid royal-blue groove -->
+    <linearGradient id="bezelGoldOuter" x1="10%" y1="8%" x2="90%" y2="92%">
+      <stop offset="0%" stop-color="#FFF9D6"/>
+      <stop offset="14%" stop-color="#F8CE4E"/>
+      <stop offset="30%" stop-color="#B9760C"/>
+      <stop offset="47%" stop-color="#FFE996"/>
+      <stop offset="65%" stop-color="#8A4E04"/>
+      <stop offset="82%" stop-color="#4A2501"/>
+      <stop offset="93%" stop-color="#C98D1E"/>
+      <stop offset="100%" stop-color="#F6CA54"/>
+    </linearGradient>
+
+    <linearGradient id="bezelBlueInlay" x1="14%" y1="10%" x2="86%" y2="90%">
+      <stop offset="0%" stop-color="#79C4FF"/>
+      <stop offset="28%" stop-color="#1A64DB"/>
+      <stop offset="56%" stop-color="#08245E"/>
+      <stop offset="82%" stop-color="#1452BA"/>
+      <stop offset="100%" stop-color="#5BAEFF"/>
+    </linearGradient>
+
+    <linearGradient id="bezelGoldChamfer" x1="15%" y1="15%" x2="85%" y2="85%">
+      <stop offset="0%" stop-color="#4A2501"/>
+      <stop offset="28%" stop-color="#9E6109"/>
+      <stop offset="62%" stop-color="#EBB22E"/>
+      <stop offset="86%" stop-color="#FFE996"/>
+      <stop offset="100%" stop-color="#FFF9D6"/>
+    </linearGradient>
+
+    <linearGradient id="bezelGlintTL" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFF9D6" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFF9D6" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="bezelGlintBR" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE996" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFF9D6" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FFE996" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Deep royal metallic blue tile field with polished blue-to-gold sheen -->
+    <clipPath id="tileClip">
+      <rect x="23.24" y="23.24" width="209.52" height="209.52" rx="38.2"/>
+    </clipPath>
+
+    <radialGradient id="tileBlueBase" cx="35%" cy="28%" r="80%" fx="29%" fy="21%">
+      <stop offset="0%" stop-color="#3B91FF"/>
+      <stop offset="22%" stop-color="#1A64DB"/>
+      <stop offset="52%" stop-color="#0A358A"/>
+      <stop offset="78%" stop-color="#04194A"/>
+      <stop offset="100%" stop-color="#020B24"/>
+    </radialGradient>
+
+    <linearGradient id="tileBlueGloss" x1="18%" y1="0%" x2="68%" y2="100%">
+      <stop offset="0%" stop-color="#D9F0FF" stop-opacity="0.34"/>
+      <stop offset="52%" stop-color="#5BAEFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#1A64DB" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Gold sheen layered strictly over dark midnight-blue lower-right to avoid olive/green mid-tones -->
+    <linearGradient id="tileGoldSheen" x1="46%" y1="46%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8A4E04" stop-opacity="0"/>
+      <stop offset="48%" stop-color="#8A4E04" stop-opacity="0"/>
+      <stop offset="70%" stop-color="#9E6109" stop-opacity="0.42"/>
+      <stop offset="86%" stop-color="#E6A720" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#FFE996" stop-opacity="0.58"/>
+    </linearGradient>
+
+    <radialGradient id="tileGoldGlow" cx="92%" cy="92%" r="48%">
+      <stop offset="0%" stop-color="#FFF4BE" stop-opacity="0.38"/>
+      <stop offset="42%" stop-color="#E6A720" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#8A4E04" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="tileInnerRim" x1="12%" y1="12%" x2="88%" y2="88%">
+      <stop offset="0%" stop-color="#020B24" stop-opacity="0.92"/>
+      <stop offset="48%" stop-color="#1A64DB" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#F5C650" stop-opacity="0.72"/>
+    </linearGradient>
+
+    <!-- Cylindrical polished gold bars with royal-blue inlaid metallic cores -->
+    <linearGradient id="barGoldL" gradientUnits="userSpaceOnUse" x1="96.26" y1="133.44" x2="105.98" y2="140.48">
+      <stop offset="0%" stop-color="#4A2501"/>
+      <stop offset="18%" stop-color="#E6A720"/>
+      <stop offset="36%" stop-color="#FFF9D6"/>
+      <stop offset="60%" stop-color="#E6A720"/>
+      <stop offset="84%" stop-color="#8A4E04"/>
+      <stop offset="100%" stop-color="#3D1F02"/>
+    </linearGradient>
+
+    <linearGradient id="barBlueL" gradientUnits="userSpaceOnUse" x1="99.34" y1="135.67" x2="102.90" y2="138.25">
+      <stop offset="0%" stop-color="#03102C"/>
+      <stop offset="25%" stop-color="#1A64DB"/>
+      <stop offset="48%" stop-color="#8CD0FF"/>
+      <stop offset="76%" stop-color="#0F46A6"/>
+      <stop offset="100%" stop-color="#03102C"/>
+    </linearGradient>
+
+    <linearGradient id="barGoldR" gradientUnits="userSpaceOnUse" x1="161.86" y1="127.78" x2="153.02" y2="135.90">
+      <stop offset="0%" stop-color="#4A2501"/>
+      <stop offset="18%" stop-color="#E6A720"/>
+      <stop offset="36%" stop-color="#FFF9D6"/>
+      <stop offset="60%" stop-color="#E6A720"/>
+      <stop offset="84%" stop-color="#8A4E04"/>
+      <stop offset="100%" stop-color="#3D1F02"/>
+    </linearGradient>
+
+    <linearGradient id="barBlueR" gradientUnits="userSpaceOnUse" x1="159.06" y1="130.35" x2="155.82" y2="133.33">
+      <stop offset="0%" stop-color="#03102C"/>
+      <stop offset="25%" stop-color="#1A64DB"/>
+      <stop offset="48%" stop-color="#8CD0FF"/>
+      <stop offset="76%" stop-color="#0F46A6"/>
+      <stop offset="100%" stop-color="#03102C"/>
+    </linearGradient>
+
+    <linearGradient id="barGoldB" gradientUnits="userSpaceOnUse" x1="130.18" y1="164.73" x2="130.94" y2="173.19">
+      <stop offset="0%" stop-color="#4A2501"/>
+      <stop offset="18%" stop-color="#E6A720"/>
+      <stop offset="36%" stop-color="#FFF9D6"/>
+      <stop offset="60%" stop-color="#E6A720"/>
+      <stop offset="84%" stop-color="#8A4E04"/>
+      <stop offset="100%" stop-color="#3D1F02"/>
+    </linearGradient>
+
+    <linearGradient id="barBlueB" gradientUnits="userSpaceOnUse" x1="130.42" y1="167.47" x2="130.70" y2="170.45">
+      <stop offset="0%" stop-color="#03102C"/>
+      <stop offset="25%" stop-color="#1A64DB"/>
+      <stop offset="48%" stop-color="#8CD0FF"/>
+      <stop offset="76%" stop-color="#0F46A6"/>
+      <stop offset="100%" stop-color="#03102C"/>
+    </linearGradient>
+
+    <!-- Glossy 3D metallic gold sphere shading + blue environmental reflection -->
+    <radialGradient id="centerHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="52%" stop-color="#FFE996" stop-opacity="0.52"/>
+      <stop offset="78%" stop-color="#E6A720" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#E6A720" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="nodeShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="60%" stop-color="#02091A" stop-opacity="0.76"/>
+      <stop offset="100%" stop-color="#02091A" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="goldSphereCenter" cx="38%" cy="33%" r="68%" fx="30%" fy="24%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="14%" stop-color="#FFF4BE"/>
+      <stop offset="34%" stop-color="#F8CE4E"/>
+      <stop offset="60%" stop-color="#B9760C"/>
+      <stop offset="81%" stop-color="#562B02"/>
+      <stop offset="93%" stop-color="#D99B24"/>
+      <stop offset="100%" stop-color="#FFE073"/>
+    </radialGradient>
+
+    <radialGradient id="goldSphereNode" cx="38%" cy="34%" r="68%" fx="31%" fy="25%">
+      <stop offset="0%" stop-color="#FFFDE6"/>
+      <stop offset="16%" stop-color="#FFE073"/>
+      <stop offset="40%" stop-color="#E6A720"/>
+      <stop offset="66%" stop-color="#8A4E04"/>
+      <stop offset="84%" stop-color="#4A2501"/>
+      <stop offset="94%" stop-color="#C98D1E"/>
+      <stop offset="100%" stop-color="#F5C650"/>
+    </radialGradient>
+
+    <linearGradient id="blueBounceGlow" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2A7BF0" stop-opacity="0.08"/>
+      <stop offset="50%" stop-color="#5BAEFF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#1A64DB" stop-opacity="0.08"/>
+    </linearGradient>
+
+    <linearGradient id="blueBounceArc" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5BAEFF" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#8CD0FF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#2A7BF0" stop-opacity="0.18"/>
+    </linearGradient>
+
+    <radialGradient id="specGold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="54%" stop-color="#FFF5C2" stop-opacity="0.64"/>
+      <stop offset="100%" stop-color="#FFE073" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- 1. Rounded-Square Metallic Tile with Double Gold Bezel and Royal-Blue Inlay -->
+  <rect x="8.24" y="11.24" width="239.52" height="239.52" rx="53.2" fill="#02091A" opacity="0.12"/>
+  <rect x="9.74" y="11.74" width="236.52" height="236.52" rx="51.7" fill="#02091A" opacity="0.16"/>
+  <rect x="10.24" y="10.24" width="235.52" height="235.52" rx="51.2" fill="url(#bezelGoldOuter)" stroke="#3D1F02" stroke-width="1.2"/>
+  <path d="M 12.48 78 L 12.48 61.44 A 48.96 48.96 0 0 1 61.44 12.48 L 86 12.48" fill="none" stroke="url(#bezelGlintTL)" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M 243.52 178 L 243.52 194.56 A 48.96 48.96 0 0 1 194.56 243.52 L 170 243.52" fill="none" stroke="url(#bezelGlintBR)" stroke-width="1.3" stroke-linecap="round"/>
+  <rect x="17.04" y="17.04" width="221.92" height="221.92" rx="44.4" fill="none" stroke="#03102C" stroke-width="4.8"/>
+  <rect x="17.04" y="17.04" width="221.92" height="221.92" rx="44.4" fill="none" stroke="url(#bezelBlueInlay)" stroke-width="3.8"/>
+  <rect x="19.14" y="19.14" width="217.72" height="217.72" rx="42.3" fill="url(#bezelGoldChamfer)"/>
+
+  <!-- Royal-Blue Metallic Tile Face with Blue-to-Gold Polished Sheen -->
+  <g clip-path="url(#tileClip)">
+    <rect x="23.24" y="23.24" width="209.52" height="209.52" rx="38.2" fill="url(#tileBlueBase)"/>
+    <rect x="23.24" y="23.24" width="209.52" height="209.52" rx="38.2" fill="url(#tileGoldSheen)"/>
+    <rect x="23.24" y="23.24" width="209.52" height="209.52" rx="38.2" fill="url(#tileGoldGlow)"/>
+    <ellipse cx="96" cy="64" rx="112" ry="58" transform="rotate(-22 96 64)" fill="url(#tileBlueGloss)"/>
+    <rect x="24.24" y="24.24" width="207.52" height="207.52" rx="37.2" fill="none" stroke="url(#tileInnerRim)" stroke-width="2.2"/>
+  </g>
+
+  <!-- 2. Metallic Connecting Bars (Thicker Upper Arms, Slightly Thinner Lower Bar) -->
+  <g stroke-linecap="round" fill="none">
+    <!-- Cast shadows -->
+    <path d="M 128 103.34 L 74.24 177.58 L 186.88 167.34 Z" stroke="#02091A" stroke-width="15.5" stroke-linejoin="round" opacity="0.62"/>
+
+    <!-- Lower connecting bar -->
+    <line x1="74.24" y1="174.08" x2="186.88" y2="163.84" stroke="#3D1F02" stroke-width="10.2"/>
+    <line x1="74.24" y1="174.08" x2="186.88" y2="163.84" stroke="url(#barGoldB)" stroke-width="8.5"/>
+    <line x1="74.24" y1="174.08" x2="186.88" y2="163.84" stroke="url(#barBlueB)" stroke-width="3"/>
+
+    <!-- Left upper arm -->
+    <line x1="128" y1="99.84" x2="74.24" y2="174.08" stroke="#3D1F02" stroke-width="13.8"/>
+    <line x1="128" y1="99.84" x2="74.24" y2="174.08" stroke="url(#barGoldL)" stroke-width="12"/>
+    <line x1="128" y1="99.84" x2="74.24" y2="174.08" stroke="url(#barBlueL)" stroke-width="4.4"/>
+
+    <!-- Right upper arm -->
+    <line x1="128" y1="99.84" x2="186.88" y2="163.84" stroke="#3D1F02" stroke-width="13.8"/>
+    <line x1="128" y1="99.84" x2="186.88" y2="163.84" stroke="url(#barGoldR)" stroke-width="12"/>
+    <line x1="128" y1="99.84" x2="186.88" y2="163.84" stroke="url(#barBlueR)" stroke-width="4.4"/>
+  </g>
+
+  <!-- 3. Three Glossy 3D Metallic Gold Node Spheres -->
+  <!-- Larger Brighter Center Sphere (Upper Middle) -->
+  <g transform="translate(128 99.84)">
+    <circle cx="0" cy="0" r="52" fill="url(#centerHalo)"/>
+    <circle cx="0" cy="4.2" r="42.5" fill="url(#nodeShadow)"/>
+    <circle cx="0" cy="0" r="38" fill="url(#goldSphereCenter)" stroke="#3D1F02" stroke-width="1.85"/>
+    <path d="M 29.9 8.0 A 31 31 0 0 1 5.4 30.5" fill="none" stroke="url(#blueBounceGlow)" stroke-width="9.5" stroke-linecap="round" opacity="0.48"/>
+    <path d="M 29.9 8.0 A 31 31 0 0 1 5.4 30.5" fill="none" stroke="url(#blueBounceArc)" stroke-width="5.4" stroke-linecap="round"/>
+    <ellipse cx="-12.5" cy="-13.8" rx="12.2" ry="7.4" transform="rotate(-38 -12.5 -13.8)" fill="url(#specGold)"/>
+    <ellipse cx="-14.2" cy="-15.2" rx="5.2" ry="2.8" transform="rotate(-38 -14.2 -15.2)" fill="#FFFFFF" opacity="0.97"/>
+    <circle cx="-21.5" cy="-4.5" r="2.2" fill="#FFF9D6" opacity="0.55"/>
+  </g>
+
+  <!-- Smaller Lower-Left Sphere -->
+  <g transform="translate(74.24 174.08)">
+    <circle cx="0" cy="3.2" r="28" fill="url(#nodeShadow)"/>
+    <circle cx="0" cy="0" r="24.32" fill="url(#goldSphereNode)" stroke="#3D1F02" stroke-width="1.65"/>
+    <path d="M 19.1 5.1 A 19.8 19.8 0 0 1 3.4 19.5" fill="none" stroke="url(#blueBounceGlow)" stroke-width="6.4" stroke-linecap="round" opacity="0.45"/>
+    <path d="M 19.1 5.1 A 19.8 19.8 0 0 1 3.4 19.5" fill="none" stroke="url(#blueBounceArc)" stroke-width="3.6" stroke-linecap="round"/>
+    <ellipse cx="-8.0" cy="-8.8" rx="7.8" ry="4.7" transform="rotate(-38 -8.0 -8.8)" fill="url(#specGold)"/>
+    <ellipse cx="-9.1" cy="-9.7" rx="3.3" ry="1.8" transform="rotate(-38 -9.1 -9.7)" fill="#FFFDF4" opacity="0.95"/>
+    <circle cx="-13.8" cy="-2.8" r="1.4" fill="#FFF9D6" opacity="0.48"/>
+  </g>
+
+  <!-- Smaller Lower-Right Sphere (Slightly Higher) -->
+  <g transform="translate(186.88 163.84)">
+    <circle cx="0" cy="3.2" r="28" fill="url(#nodeShadow)"/>
+    <circle cx="0" cy="0" r="24.32" fill="url(#goldSphereNode)" stroke="#3D1F02" stroke-width="1.65"/>
+    <path d="M 19.1 5.1 A 19.8 19.8 0 0 1 3.4 19.5" fill="none" stroke="url(#blueBounceGlow)" stroke-width="6.4" stroke-linecap="round" opacity="0.45"/>
+    <path d="M 19.1 5.1 A 19.8 19.8 0 0 1 3.4 19.5" fill="none" stroke="url(#blueBounceArc)" stroke-width="3.6" stroke-linecap="round"/>
+    <ellipse cx="-8.0" cy="-8.8" rx="7.8" ry="4.7" transform="rotate(-38 -8.0 -8.8)" fill="url(#specGold)"/>
+    <ellipse cx="-9.1" cy="-9.7" rx="3.3" ry="1.8" transform="rotate(-38 -9.1 -9.7)" fill="#FFFDF4" opacity="0.95"/>
+    <circle cx="-13.8" cy="-2.8" r="1.4" fill="#FFF9D6" opacity="0.48"/>
+  </g>
+</svg>

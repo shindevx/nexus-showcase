@@ -1,0 +1,31 @@
+{
+ "files": [
+  {
+   "kind": "md",
+   "name": "DESK.md",
+   "rel": "DESK.md",
+   "bytes": 158,
+   "mtime": "2026-11-29T13:48:00-06:00",
+   "sha256": "d868f8eb05be8c46ea92a1c545d408c2344c6c0aa3cdeecdb8d3818eea2f8b54",
+   "thumb": "/fixtures/projects/DESK/thumbs/aad5e094dbc6.png",
+   "thumb_kind": "icon",
+   "open_url": "/open?demo=1",
+   "hidden": true,
+   "system": true
+  },
+  {
+   "kind": "json",
+   "name": "shopping.json",
+   "rel": "shopping.json",
+   "bytes": 1384,
+   "mtime": "2026-11-29T13:48:00-06:00",
+   "sha256": "0b4053ded7be3cf5eec8d278e240514129a8a63334cbecc79442735ae6472fef",
+   "thumb": "/fixtures/projects/DESK/thumbs/de5deaaf0ce5.png",
+   "thumb_kind": "icon",
+   "open_url": "/open?demo=1",
+   "hidden": true,
+   "system": true
+  }
+ ],
+ "linked_proposals": []
+}

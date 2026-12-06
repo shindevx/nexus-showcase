@@ -1,0 +1,23 @@
+{
+ "id": "img-0001",
+ "project": "RECIPES",
+ "created": "2026-12-05T23:26:02-06:00",
+ "caption": "onboarding-screens.png",
+ "cloud_ok": false,
+ "current": 1,
+ "versions": [
+  {
+   "v": 1,
+   "file": "img-0001-v1.png",
+   "sha256": "2a9a695b1c06b17e814f37112200665998f507a48f981bb7d4191ef7b65c2f67",
+   "width": 1280,
+   "height": 800,
+   "bytes": 24650,
+   "source": "file",
+   "original_name": "onboarding-screens.png",
+   "created": "2026-12-05T23:26:02-06:00",
+   "pins": [],
+   "marked": []
+  }
+ ]
+}

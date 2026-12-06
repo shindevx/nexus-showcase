@@ -1,0 +1,18 @@
+{
+ "files": [
+  {
+   "kind": "md",
+   "name": "LEDGER.md",
+   "rel": "LEDGER.md",
+   "bytes": 199,
+   "mtime": "2026-11-26T18:36:00-06:00",
+   "sha256": "6b81d0114d9b2f5a1dc694cda120edc51d5b3eaa473dcadc5540f0f6f5148658",
+   "thumb": "/fixtures/projects/LEDGER/thumbs/5493cf1e8859.png",
+   "thumb_kind": "icon",
+   "open_url": "/open?demo=1",
+   "hidden": true,
+   "system": true
+  }
+ ],
+ "linked_proposals": []
+}

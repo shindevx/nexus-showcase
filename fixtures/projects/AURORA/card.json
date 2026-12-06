@@ -1,0 +1,128 @@
+{
+ "card": {
+  "pid": "AURORA",
+  "title": "Aurora Dashboard",
+  "type": "Web app",
+  "status": "In review",
+  "owner": "QTessa",
+  "summary": "A calm analytics dashboard with live cards, theme picker and soft gradients. Layout v3 is ready for a final look before polish.",
+  "proposal_only": false,
+  "reviewing": "",
+  "linked_to": "",
+  "linked_proposal": "",
+  "summary_short": "A calm analytics dashboard with live cards, theme picker and soft gradients. Layout v3 is ready for a final look before polish.",
+  "image_count": 2,
+  "message_count": 5,
+  "updated": "2026-12-01T13:48:00-06:00",
+  "linked_proposals": [
+   {
+    "primary": "AURORA",
+    "projects": [
+     "AURORA",
+     "NIMBUS"
+    ],
+    "file": "2026-11-26 Shared Theme Tokens (proposal).md",
+    "title": "Shared Theme Tokens",
+    "status": "PROPOSAL",
+    "path": "Team/Proposals/2026-11-26 Shared Theme Tokens (proposal).md",
+    "orphan_pid": null,
+    "earlier_copies": 0
+   }
+  ],
+  "open": true,
+  "folder": "Team/Projects/AURORA",
+  "folder_url": "/open?path=Team/Projects/AURORA"
+ },
+ "images": [
+  {
+   "id": "img-0001",
+   "project": "AURORA",
+   "created": "2026-12-05T23:26:02-06:00",
+   "caption": "aurora-layout-v3.png",
+   "cloud_ok": false,
+   "current": 1,
+   "versions": [
+    {
+     "v": 1,
+     "file": "img-0001-v1.png",
+     "sha256": "1fdb7bedfac3f74ca08150ede0a8119c761cf5e34d2bd30072cf9154a2b9db72",
+     "width": 1280,
+     "height": 800,
+     "bytes": 35038,
+     "source": "file",
+     "original_name": "aurora-layout-v3.png",
+     "created": "2026-12-05T23:26:02-06:00",
+     "pins": [
+      {
+       "shape": "square",
+       "style": "clear",
+       "color": "#ff2d55",
+       "x": 0.03,
+       "y": 0.12,
+       "note": "Make the three meter cards the same height.",
+       "status": "done",
+       "w": 0.94,
+       "h": 0.19,
+       "n": 1
+      },
+      {
+       "shape": "arrow",
+       "style": "clear",
+       "color": "#ffd60a",
+       "x": 0.55,
+       "y": 0.95,
+       "note": "Even the gap between rows (16 px).",
+       "status": "open",
+       "x2": 0.62,
+       "y2": 0.82,
+       "n": 2
+      },
+      {
+       "shape": "circle",
+       "style": "clear",
+       "color": "#30d158",
+       "x": 0.7,
+       "y": 0.02,
+       "note": "Move theme picker here.",
+       "status": "open",
+       "w": 0.28,
+       "h": 0.07,
+       "n": 3
+      }
+     ],
+     "marked": [
+      {
+       "file": "img-0001-v1-marked-001.png",
+       "created": "2026-12-05T23:26:02-06:00",
+       "pins": 3,
+       "sha256": "d7841873494da70e5d01fceb900f279476c40aba789fce9fcb8c22f67e655994"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "img-0002",
+   "project": "AURORA",
+   "created": "2026-12-05T23:26:02-06:00",
+   "caption": "aurora-mint-theme.png",
+   "cloud_ok": false,
+   "current": 1,
+   "versions": [
+    {
+     "v": 1,
+     "file": "img-0002-v1.png",
+     "sha256": "4a6152477d23f3a9dbd77b084292a2412bccab4e0f8be3f299b98bde2e677309",
+     "width": 1280,
+     "height": 800,
+     "bytes": 35108,
+     "source": "file",
+     "original_name": "aurora-mint-theme.png",
+     "created": "2026-12-05T23:26:02-06:00",
+     "pins": [],
+     "marked": []
+    }
+   ]
+  }
+ ]
+}

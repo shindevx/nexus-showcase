@@ -1,0 +1,24 @@
+[
+ {
+  "id": "m-34c3e579c7",
+  "ts": "2026-11-22T13:48:00-06:00",
+  "author": "claude",
+  "kind": "message",
+  "text": "Shipped. Uptime bars and incident notes are live in the demo.",
+  "reply_to": null,
+  "mentions": [],
+  "pin_refs": [],
+  "seq": 0
+ },
+ {
+  "id": "m-a7017b8609",
+  "ts": "2026-11-22T14:25:00-06:00",
+  "author": "owner",
+  "kind": "message",
+  "text": "Nice work, team!",
+  "reply_to": null,
+  "mentions": [],
+  "pin_refs": [],
+  "seq": 1
+ }
+]

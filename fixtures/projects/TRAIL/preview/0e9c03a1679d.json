@@ -1,0 +1,8 @@
+{
+ "kind": "md",
+ "name": "2026-11-24 Trailhead Data Sources (proposal).md",
+ "sha256": "c9eaae41936abdaad493e0331cf08522b038e5b250fb1c3106a7d12a0afa446c",
+ "html": "<h1>Trailhead Data Sources</h1>\n<p>Status: PROPOSAL</p>\n<p>Option A: open map tiles plus community trail data. Option B: a curated starter set of 200 trails.</p>\n<p>Recommendation: start with B, add A later.</p>",
+ "bytes": 187,
+ "shopping": false
+}

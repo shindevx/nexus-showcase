@@ -1,0 +1,23 @@
+{
+ "card": {
+  "pid": "ORBIT",
+  "title": "Orbit Habit Tracker",
+  "type": "Mobile app",
+  "status": "Completed",
+  "owner": "QTessa",
+  "summary": "Streak-based habit tracker with gentle reminders. Version 1 complete.",
+  "proposal_only": false,
+  "reviewing": "",
+  "linked_to": "",
+  "linked_proposal": "",
+  "summary_short": "Streak-based habit tracker with gentle reminders. Version 1 complete.",
+  "image_count": 0,
+  "message_count": 1,
+  "updated": "2026-11-21T11:24:00-06:00",
+  "linked_proposals": [],
+  "open": true,
+  "folder": "Team/Projects/ORBIT",
+  "folder_url": "/open?path=Team/Projects/ORBIT"
+ },
+ "images": []
+}

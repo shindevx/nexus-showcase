@@ -1,0 +1,23 @@
+{
+ "card": {
+  "pid": "LEDGER",
+  "title": "Ledger Lite",
+  "type": "Desktop tool",
+  "status": "Paused",
+  "owner": "Claude",
+  "summary": "Tiny personal budgeting tool with categories and monthly charts, all on-device. Paused until the chart library choice is made.",
+  "proposal_only": false,
+  "reviewing": "",
+  "linked_to": "",
+  "linked_proposal": "",
+  "summary_short": "Tiny personal budgeting tool with categories and monthly charts, all on-device. Paused until the chart library choice is made.",
+  "image_count": 0,
+  "message_count": 1,
+  "updated": "2026-11-26T18:36:00-06:00",
+  "linked_proposals": [],
+  "open": true,
+  "folder": "Team/Projects/LEDGER",
+  "folder_url": "/open?path=Team/Projects/LEDGER"
+ },
+ "images": []
+}

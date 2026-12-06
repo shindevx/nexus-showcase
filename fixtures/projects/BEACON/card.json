@@ -1,0 +1,23 @@
+{
+ "card": {
+  "pid": "BEACON",
+  "title": "Beacon Status Page",
+  "type": "Website",
+  "status": "Done",
+  "owner": "Claude",
+  "summary": "Public status page with uptime bars and incident notes. Shipped and handed off.",
+  "proposal_only": false,
+  "reviewing": "",
+  "linked_to": "",
+  "linked_proposal": "",
+  "summary_short": "Public status page with uptime bars and incident notes. Shipped and handed off.",
+  "image_count": 0,
+  "message_count": 2,
+  "updated": "2026-11-22T13:48:00-06:00",
+  "linked_proposals": [],
+  "open": false,
+  "folder": "Team/Projects/BEACON",
+  "folder_url": "/open?path=Team/Projects/BEACON"
+ },
+ "images": []
+}

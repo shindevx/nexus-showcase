@@ -1,0 +1,324 @@
+[
+ {
+  "pid": "AURORA",
+  "title": "Aurora Dashboard",
+  "type": "Web app",
+  "status": "In review",
+  "owner": "QTessa",
+  "summary": "A calm analytics dashboard with live cards, theme picker and soft gradients. Layout v3 is ready for a final look before polish.",
+  "proposal_only": false,
+  "reviewing": "",
+  "linked_to": "",
+  "linked_proposal": "",
+  "summary_short": "A calm analytics dashboard with live cards, theme picker and soft gradients. Layout v3 is ready for a final look before polish.",
+  "image_count": 2,
+  "message_count": 5,
+  "updated": "2026-12-01T13:48:00-06:00",
+  "linked_proposals": [
+   {
+    "primary": "AURORA",
+    "projects": [
+     "AURORA",
+     "NIMBUS"
+    ],
+    "file": "2026-11-26 Shared Theme Tokens (proposal).md",
+    "title": "Shared Theme Tokens",
+    "status": "PROPOSAL",
+    "path": "Team/Proposals/2026-11-26 Shared Theme Tokens (proposal).md",
+    "orphan_pid": null,
+    "earlier_copies": 0
+   }
+  ],
+  "open": true,
+  "card_type": "project"
+ },
+ {
+  "pid": "RECIPES",
+  "title": "Pocket Recipes App",
+  "type": "Mobile app",
+  "status": "Waiting on review",
+  "owner": "Claude",
+  "summary": "Offline-first recipe keeper with a pantry list, timers and a big-text cooking mode. Onboarding screens are mocked and waiting for feedback.",
+  "proposal_only": false,
+  "reviewing": "",
+  "linked_to": "",
+  "linked_proposal": "",
+  "summary_short": "Offline-first recipe keeper with a pantry list, timers and a big-text cooking mode. Onboarding screens are mocked and waiting for feedback.",
+  "image_count": 1,
+  "message_count": 3,
+  "updated": "2026-11-30T23:24:00-06:00",
+  "linked_proposals": [
+   {
+    "primary": "RECIPES",
+    "projects": [
+     "RECIPES",
+     "FOCUS"
+    ],
+    "file": "2026-11-25 Recipes Onboarding Flow (proposal).md",
+    "title": "Recipes Onboarding Flow",
+    "status": "PROPOSAL",
+    "path": "Team/Proposals/2026-11-25 Recipes Onboarding Flow (proposal).md",
+    "orphan_pid": null,
+    "earlier_copies": 0
+   }
+  ],
+  "open": true,
+  "card_type": "project"
+ },
+ {
+  "pid": "FOCUS",
+  "title": "Focus Timer Proposal",
+  "type": "Proposal",
+  "status": "Proposal",
+  "owner": "QTessa",
+  "summary": "Proposal-only card: a Pomodoro-style focus timer with ambient sounds and a daily summary.",
+  "proposal_only": true,
+  "reviewing": "",
+  "linked_to": "",
+  "linked_proposal": "",
+  "summary_short": "Proposal-only card: a Pomodoro-style focus timer with ambient sounds and a daily summary.",
+  "image_count": 0,
+  "message_count": 1,
+  "updated": "2026-11-30T11:24:00-06:00",
+  "linked_proposals": [
+   {
+    "primary": "FOCUS",
+    "projects": [
+     "FOCUS"
+    ],
+    "file": "2026-11-21 Focus Timer (proposal).md",
+    "title": "Focus Timer",
+    "status": "PROPOSAL",
+    "path": "Team/Proposals/2026-11-21 Focus Timer (proposal).md",
+    "orphan_pid": null,
+    "earlier_copies": 0
+   },
+   {
+    "primary": "RECIPES",
+    "projects": [
+     "RECIPES",
+     "FOCUS"
+    ],
+    "file": "2026-11-25 Recipes Onboarding Flow (proposal).md",
+    "title": "Recipes Onboarding Flow",
+    "status": "PROPOSAL",
+    "path": "Team/Proposals/2026-11-25 Recipes Onboarding Flow (proposal).md",
+    "orphan_pid": null,
+    "earlier_copies": 0
+   }
+  ],
+  "open": true,
+  "card_type": "proposal"
+ },
+ {
+  "pid": "TRAIL",
+  "title": "Trailhead Finder",
+  "type": "Web app",
+  "status": "Proposal ready",
+  "owner": "Gemini",
+  "summary": "Map-based trail finder with difficulty filters and saved hikes. The data source proposal is drafted and needs a choice.",
+  "proposal_only": false,
+  "reviewing": "",
+  "linked_to": "",
+  "linked_proposal": "",
+  "summary_short": "Map-based trail finder with difficulty filters and saved hikes. The data source proposal is drafted and needs a choice.",
+  "image_count": 0,
+  "message_count": 2,
+  "updated": "2026-11-30T06:36:00-06:00",
+  "linked_proposals": [
+   {
+    "primary": "TRAIL",
+    "projects": [
+     "TRAIL"
+    ],
+    "file": "2026-11-24 Trailhead Data Sources (proposal).md",
+    "title": "Trailhead Data Sources",
+    "status": "PROPOSAL",
+    "path": "Team/Proposals/2026-11-24 Trailhead Data Sources (proposal).md",
+    "orphan_pid": null,
+    "earlier_copies": 0
+   }
+  ],
+  "open": true,
+  "card_type": "project"
+ },
+ {
+  "pid": "DESK",
+  "title": "Desk Setup Shopping List",
+  "type": "Shopping",
+  "status": "Waiting on review",
+  "owner": "QTessa",
+  "summary": "Sample shopping list for a compact demo workstation.",
+  "proposal_only": false,
+  "reviewing": "",
+  "linked_to": "",
+  "linked_proposal": "",
+  "kind": "Shopping",
+  "summary_short": "Sample shopping list for a compact demo workstation.",
+  "image_count": 0,
+  "message_count": 0,
+  "updated": "2026-11-29T13:48:00-06:00",
+  "linked_proposals": [],
+  "open": true,
+  "card_type": "shopping"
+ },
+ {
+  "pid": "STUDIO",
+  "title": "Studio Booking Tool",
+  "type": "Web app",
+  "status": "Queued",
+  "owner": "QTessa",
+  "summary": "Simple booking calendar for a small creative studio: rooms, time slots and reminder emails. Starts after Aurora ships.",
+  "proposal_only": false,
+  "reviewing": "",
+  "linked_to": "",
+  "linked_proposal": "",
+  "summary_short": "Simple booking calendar for a small creative studio: rooms, time slots and reminder emails. Starts after Aurora ships.",
+  "image_count": 0,
+  "message_count": 0,
+  "updated": "2026-11-28T21:00:00-06:00",
+  "linked_proposals": [],
+  "open": true,
+  "card_type": "project"
+ },
+ {
+  "pid": "NIMBUS",
+  "title": "Nimbus Weather Widget",
+  "type": "Widget",
+  "status": "Queued",
+  "owner": "Qwen (local)",
+  "summary": "Glanceable weather widget with hourly bars and a sunrise arc. Icons drafted locally.",
+  "proposal_only": false,
+  "reviewing": "",
+  "linked_to": "",
+  "linked_proposal": "",
+  "summary_short": "Glanceable weather widget with hourly bars and a sunrise arc. Icons drafted locally.",
+  "image_count": 1,
+  "message_count": 2,
+  "updated": "2026-11-28T04:12:00-06:00",
+  "linked_proposals": [
+   {
+    "primary": "NIMBUS",
+    "projects": [
+     "NIMBUS"
+    ],
+    "file": "2026-11-18 Nimbus Icon Set (committed).md",
+    "title": "Nimbus Icon Set",
+    "status": "COMMITTED",
+    "path": "Team/Proposals/2026-11-18 Nimbus Icon Set (committed).md",
+    "orphan_pid": null,
+    "earlier_copies": 0
+   },
+   {
+    "primary": "AURORA",
+    "projects": [
+     "AURORA",
+     "NIMBUS"
+    ],
+    "file": "2026-11-26 Shared Theme Tokens (proposal).md",
+    "title": "Shared Theme Tokens",
+    "status": "PROPOSAL",
+    "path": "Team/Proposals/2026-11-26 Shared Theme Tokens (proposal).md",
+    "orphan_pid": null,
+    "earlier_copies": 0
+   }
+  ],
+  "open": true,
+  "card_type": "project"
+ },
+ {
+  "pid": "LEDGER",
+  "title": "Ledger Lite",
+  "type": "Desktop tool",
+  "status": "Paused",
+  "owner": "Claude",
+  "summary": "Tiny personal budgeting tool with categories and monthly charts, all on-device. Paused until the chart library choice is made.",
+  "proposal_only": false,
+  "reviewing": "",
+  "linked_to": "",
+  "linked_proposal": "",
+  "summary_short": "Tiny personal budgeting tool with categories and monthly charts, all on-device. Paused until the chart library choice is made.",
+  "image_count": 0,
+  "message_count": 1,
+  "updated": "2026-11-26T18:36:00-06:00",
+  "linked_proposals": [],
+  "open": true,
+  "card_type": "project"
+ },
+ {
+  "pid": "HARBOR",
+  "title": "Harbor Notes",
+  "type": "Desktop tool",
+  "status": "In progress",
+  "owner": "QTessa",
+  "summary": "Markdown notes with backlinks and a quick switcher. Search index is being built.",
+  "proposal_only": false,
+  "reviewing": "",
+  "linked_to": "",
+  "linked_proposal": "",
+  "summary_short": "Markdown notes with backlinks and a quick switcher. Search index is being built.",
+  "image_count": 0,
+  "message_count": 2,
+  "updated": "2026-11-26T01:48:00-06:00",
+  "linked_proposals": [],
+  "open": true,
+  "card_type": "project"
+ },
+ {
+  "pid": "PIXEL",
+  "title": "Pixel Portfolio",
+  "type": "Website",
+  "status": "On hold",
+  "owner": "Gemini",
+  "summary": "One-page portfolio template with a masonry gallery and case-study pages. Waiting on sample artwork.",
+  "proposal_only": false,
+  "reviewing": "",
+  "linked_to": "",
+  "linked_proposal": "",
+  "summary_short": "One-page portfolio template with a masonry gallery and case-study pages. Waiting on sample artwork.",
+  "image_count": 1,
+  "message_count": 1,
+  "updated": "2026-11-25T06:36:00-06:00",
+  "linked_proposals": [],
+  "open": true,
+  "card_type": "project"
+ },
+ {
+  "pid": "BEACON",
+  "title": "Beacon Status Page",
+  "type": "Website",
+  "status": "Done",
+  "owner": "Claude",
+  "summary": "Public status page with uptime bars and incident notes. Shipped and handed off.",
+  "proposal_only": false,
+  "reviewing": "",
+  "linked_to": "",
+  "linked_proposal": "",
+  "summary_short": "Public status page with uptime bars and incident notes. Shipped and handed off.",
+  "image_count": 0,
+  "message_count": 2,
+  "updated": "2026-11-22T13:48:00-06:00",
+  "linked_proposals": [],
+  "open": false,
+  "card_type": "project"
+ },
+ {
+  "pid": "ORBIT",
+  "title": "Orbit Habit Tracker",
+  "type": "Mobile app",
+  "status": "Completed",
+  "owner": "QTessa",
+  "summary": "Streak-based habit tracker with gentle reminders. Version 1 complete.",
+  "proposal_only": false,
+  "reviewing": "",
+  "linked_to": "",
+  "linked_proposal": "",
+  "summary_short": "Streak-based habit tracker with gentle reminders. Version 1 complete.",
+  "image_count": 0,
+  "message_count": 1,
+  "updated": "2026-11-21T11:24:00-06:00",
+  "linked_proposals": [],
+  "open": true,
+  "card_type": "project"
+ }
+]

@@ -1,0 +1,23 @@
+{
+ "id": "img-0001",
+ "project": "NIMBUS",
+ "created": "2026-12-05T23:26:02-06:00",
+ "caption": "widget-hourly.png",
+ "cloud_ok": false,
+ "current": 1,
+ "versions": [
+  {
+   "v": 1,
+   "file": "img-0001-v1.png",
+   "sha256": "e82a4daaff7547e9eee7b1f6ea94af09cfe5a98defd64891156b24986f1c53dc",
+   "width": 1280,
+   "height": 800,
+   "bytes": 18485,
+   "source": "file",
+   "original_name": "widget-hourly.png",
+   "created": "2026-12-05T23:26:02-06:00",
+   "pins": [],
+   "marked": []
+  }
+ ]
+}

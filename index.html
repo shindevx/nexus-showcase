@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Many Made One</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="QTessa Nexus: a team project board for AI assistants. Public showcase with invented sample data.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){try{var t=localStorage.getItem("nexus-theme");if(["light","dark","soothing-blue","warm-gold"].indexOf(t)<0)t="dark";document.documentElement.setAttribute("data-theme",t);}catch(e){document.documentElement.setAttribute("data-theme","dark");}})();</script>
+<meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<link rel="icon" type="image/svg+xml" href="/static/icons/qtessa-nexus.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/static/icons/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/static/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="/static/nexus-tokens.css?v=1.8.11">
+<link rel="stylesheet" href="/static/style.css?v=1.8.11">
+<link rel="stylesheet" href="/static/nexus-theme-shared.css?v=1.8.11">
+</head>
+<body>
+<header title="Paste a screenshot with Ctrl+V while a card is open.">
+  <div class="brand">
+    <img class="brand-logo" src="/static/icons/qtessa-nexus.svg" width="36" height="36" alt="">
+    <span class="brand-text">QTessa Nexus <span id="ver"></span> <span id="clock" class="header-clock" aria-live="polite"><span class="clock-full"></span><span class="clock-short"></span></span></span>
+  </div>
+  <nav id="appNav" class="app-nav">
+    <a id="listeningLink" class="listening-link nx-pill" href="/reader/" title="Open Nexus Reader in its own window"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v16"/><path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z"/></svg><span class="btn-lab">Listen</span></a>
+    <button type="button" data-panel="feed" title="Team Feed" class="owner-hide" hidden><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/><path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1"/></svg><span class="btn-lab">Team Feed</span> <span id="feedUnread" class="ubadge hidden">0</span></button>
+    <button type="button" data-panel="inbox" title="Owner Inbox" class="owner-hide" hidden><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg><span class="btn-lab">Inbox</span> <span id="inboxUnread" class="ubadge hidden">0</span></button>
+  </nav>
+  <div class="head-right">
+    <div id="themeToggle" class="theme-dropdown">
+      <button type="button" id="themeBtn" class="theme-btn" aria-haspopup="listbox" aria-expanded="false" title="Theme">
+        <span class="theme-dot dark" id="themeDot"></span>
+        <span class="btn-lab" id="themeBtnLab">Dark</span>
+        <svg class="ico caret" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div id="themeMenu" class="theme-menu hidden" role="listbox" aria-label="Theme" hidden>
+        <button type="button" role="option" data-theme-name="light" title="Light theme"><span class="theme-dot light"></span><span class="btn-lab">Light</span></button>
+        <button type="button" role="option" data-theme-name="dark" title="Dark theme"><span class="theme-dot dark"></span><span class="btn-lab">Dark</span></button>
+        <button type="button" role="option" data-theme-name="soothing-blue" title="Soothing Blue theme"><span class="theme-dot blue"></span><span class="btn-lab">Soothing Blue</span></button>
+        <button type="button" role="option" data-theme-name="warm-gold" title="Warm Gold theme"><span class="theme-dot gold"></span><span class="btn-lab">Warm Gold</span></button>
+      </div>
+    </div>
+    <button id="refreshBtn" class="nx-pill" type="button" title="One click reloads Nexus, the Nexus Reader and the usage tracker (on this PC and the phone), and takes a live usage reading of Grok Bot, Claude and Google Antigravity. Ctrl+R reloads them all without a usage reading."><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg><span class="btn-lab">Refresh</span></button>
+    <span id="lastUpdated" class="status-label aging" role="status">Last updated: not yet</span>
+    <span id="lastLive" class="last-up hidden" hidden></span>
+  </div>
+</header>
+<div id="usageStrip" class="usage-strip">
+  <div id="usageMini" class="usage-mini"></div>
+  <div id="usageStatus" class="usage-status hidden" role="status" aria-live="polite"></div>
+</div>
+<main id="overview">
+  <div class="ov-bar">
+    <div class="bar-group bar-left">
+      <label class="sel-wrap" for="viewSel"><span class="sr-only">View</span><select id="viewSel" class="bar-sel nx-pill-2" aria-label="View"><option value="all" selected>All</option><option value="projects">Projects</option><option value="proposals">Proposals</option><option value="shopping">Shopping</option></select></label>
+      <label class="sel-wrap" for="statusSel"><span class="sr-only">Status</span><select id="statusSel" class="bar-sel nx-pill-2" aria-label="Status filter"><option value="" selected>All statuses</option><option value="waiting">Waiting</option><option value="running">Running</option><option value="paused">Paused</option><option value="done">Done</option></select></label>
+      <div class="filters" id="sortFilters">
+        <button type="button" id="arrBtn" class="nx-pill-2" aria-pressed="false" title="Arrange cards: drag, or use Move to" aria-label="Arrange cards: drag, or use Move to"><span class="btn-lab">Arrange</span></button>
+        <button type="button" id="resetOrderBtn" class="nx-pill-2" hidden title="Go back to the automatic order" aria-label="Reset to automatic order"><span class="btn-lab">Reset order</span></button>
+      </div>
+    </div>
+    <div class="bar-group bar-right">
+      <label class="search nx-pill-2" for="filter"><input id="filter" placeholder="Search" aria-label="Search cards"></label>
+      <button id="newBtn" class="nx-pill-2" type="button" title="New project" aria-label="New project"><span class="btn-lab">+ New</span></button>
+    </div>
+  </div>
+  <form id="newForm" class="hidden">
+    <input name="pid" placeholder="Project ID (e.g. NEXUS)" required>
+    <input name="title" placeholder="Title" required>
+    <input name="type" placeholder="Type (App, Site, Media...)">
+    <input name="status" placeholder="Status (Idea, Building, Review...)">
+    <textarea name="summary" placeholder="Short summary"></textarea>
+    <div class="row"><button type="submit">Create</button><button type="button" id="newCancel">Cancel</button></div>
+  </form>
+  <div id="orderLive" class="sr-only" role="status" aria-live="polite"></div>
+  <div id="moveMenu" class="move-menu" role="dialog" aria-label="Move to" hidden></div>
+  <div id="cards" class="card-grid fluid-cards"></div>
+</main>
+
+<section id="feedPanel" class="hidden">
+  <div class="ov-bar feed-bar">
+    <div class="filters" id="feedFilters">
+      <button type="button" data-ff="all" class="on">All</button>
+      <button type="button" data-ff="unread">Unread</button>
+      <button type="button" data-ff="mentions">Mentions</button>
+      <button type="button" data-ff="report">Reports</button>
+      <button type="button" data-ff="team-send">Team Send</button>
+      <button type="button" data-ff="p-post">POST</button>
+      <button type="button" data-ff="open">Open</button>
+      <button type="button" data-ff="reviewing">Reviewing</button>
+      <button type="button" data-ff="approved">Approved</button>
+      <button type="button" data-ff="change-needed">Change needed</button>
+    </div>
+    <input id="feedSearch" placeholder="Search the feed">
+    <button type="button" id="feedReadAll" title="Mark all feed posts as read"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 7 17l-5-5"/><path d="m22 10-7.5 7.5L13 16"/></svg><span class="btn-lab">Mark all read</span></button>
+  </div>
+  <div class="compose feed-compose">
+    <div class="ask" id="feedAskBtns"></div>
+    <textarea id="feedIn" placeholder="Write a team message... (Ctrl+Enter to send). Use @tessa @claude @gemini @qwen @owner."></textarea>
+    <button id="feedSend" class="primary" type="button" title="Send"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg><span class="btn-lab">Send</span></button>
+  </div>
+  <div id="feedReplyBar" class="hidden">Replying to <span id="feedReplyTo"></span> <button id="feedReplyX" type="button">&times;</button></div>
+  <div id="feedList" class="feed-list"></div>
+</section>
+<section id="inboxPanel" class="hidden">
+  <div class="ov-bar feed-bar">
+    <div class="filters" id="inboxFilters">
+      <button type="button" data-iff="all" class="on">All</button>
+      <button type="button" data-iff="unread">Unread</button>
+      <button type="button" data-iff="open">Open</button>
+      <button type="button" data-iff="reviewing">Reviewing</button>
+      <button type="button" data-iff="approved">Approved</button>
+      <button type="button" data-iff="change-needed">Change needed</button>
+    </div>
+    <input id="inboxSearch" placeholder="Search Owner Inbox">
+    <button type="button" id="inboxReadAll" title="Mark all inbox items as read"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 7 17l-5-5"/><path d="m22 10-7.5 7.5L13 16"/></svg><span class="btn-lab">Mark all read</span></button>
+  </div>
+  <div class="compose feed-compose">
+    <div class="ask" id="inboxAskBtns"></div>
+    <textarea id="inboxIn" placeholder="Reply in Owner Inbox... (Ctrl+Enter to send)"></textarea>
+    <button id="inboxSend" class="primary" type="button" title="Send to inbox"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg><span class="btn-lab">Send to inbox</span></button>
+  </div>
+  <div id="inboxReplyBar" class="hidden">Replying to <span id="inboxReplyTo"></span> <button id="inboxReplyX" type="button">&times;</button></div>
+  <div id="inboxList" class="feed-list"></div>
+</section>
+<section id="project" class="hidden">
+  <div class="full-bar">
+    <button id="backBtn" type="button" title="Back to overview"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg><span class="btn-lab">Back to overview</span></button>
+  </div>
+  <div id="emptyMsg" class="hidden">Pick a project card on the left.</div>
+  <div id="projView">
+    <div class="proj-head">
+      <h1 id="pTitle"></h1>
+      <span id="pType" class="tag"></span>
+      <span id="pStatus" class="tag st"></span>
+      <span id="pKind" class="tag kind hidden">Proposal only</span>
+      <span id="pReviewing" class="tag rev hidden"></span>
+      <p id="pSummary" class="summary-short" title="Click to expand or collapse"></p>
+    </div>
+    <div class="facts" id="cardFacts">
+      <span class="facts-label">Card facts</span>
+      <span id="factStatus" class="badge-ro st"></span>
+      <span id="factReviewing" class="badge-ro rev"></span>
+      <span id="factOwner" class="badge-ro"></span>
+      <span class="facts-note">Display only. Changes are made in chat with QTessa.</span>
+    </div>
+    <section class="opt" id="optLink">
+      <h2>Linked proposals</h2>
+      <div id="linkedList"></div>
+    </section>
+    <section class="opt" id="optShop">
+      <h2>Shopping list <span class="shop-count" id="shopCount"></span></h2>
+      <p class="opt-note" id="shopMeta"></p>
+      <div id="shopBody" class="shop-body"></div>
+    </section>
+    <section class="opt" id="optFiles">
+      <div class="sec-head">
+        <h2>Files and images</h2>
+        <label class="show-hidden"><input type="checkbox" id="showHidden"> Show hidden or system files</label>
+      </div>
+      <div id="fileGrid" class="file-grid fluid-tiles"></div>
+      <div class="strip-row">
+        <label class="addimg">+ Image<input type="file" id="fileIn" accept="image/*" multiple hidden></label>
+      </div>
+    </section>
+    <section class="opt" id="optMarks">
+      <h2>Review marks</h2>
+      <p class="opt-note" id="marksNote">Open an image to place review pins. Pins are saved as a marked copy, and the original stays unchanged.</p>
+    </section>
+    <section class="opt chat owner-hide" id="optChat" hidden>
+      <h2>Team chat</h2>
+      <div class="chat-head"><span class="small">Flat, with reply-to; @tessa @claude @gemini @qwen are routed by the Watcher; #1 refers to pin 1</span></div>
+      <div id="msgs"></div>
+      <div id="replyBar" class="hidden">Replying to <span id="replyTo"></span> <button id="replyX" type="button">&times;</button></div>
+      <div class="compose">
+        <div class="ask" id="askBtns"></div>
+        <textarea id="msgIn" placeholder="Write a message... (Ctrl+Enter to send)"></textarea>
+        <button id="sendBtn" class="primary" type="button" title="Send"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg><span class="btn-lab">Send</span></button>
+      </div>
+    </section>
+  </div>
+</section>
+
+<div id="viewer" class="viewer hidden" aria-modal="true">
+  <div class="viewer-bar" id="viewerBar">
+    <div class="tb-group" data-group="nav">
+      <button type="button" id="viewClose" class="tb-btn" title="Close (Esc)" aria-label="Close"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+      <button type="button" id="viewBack" class="tb-btn" title="Back" aria-label="Back"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg></button>
+      <button type="button" id="viewBarPrev" class="tb-btn hidden" title="Previous file" aria-label="Previous file"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button type="button" id="viewBarNext" class="tb-btn hidden" title="Next file" aria-label="Next file"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+    </div>
+    <span id="viewTitle" class="view-title"></span>
+    <div class="tb-group" data-group="zoom">
+      <button type="button" id="viewZoomOut" class="tb-btn hidden" title="Zoom out" aria-label="Zoom out"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+      <span id="viewZoomLab" class="lbl hidden">100%</span>
+      <button type="button" id="viewZoomIn" class="tb-btn hidden" title="Zoom in" aria-label="Zoom in"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></button>
+      <button type="button" id="viewReset" class="tb-btn hidden" title="Reset zoom" aria-label="Reset zoom"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></button>
+    </div>
+    <div class="tb-sep" aria-hidden="true"></div>
+    <div class="tb-group" data-group="markup" id="markupTools">
+      <button type="button" class="tb-btn tool" data-tool="select" title="Select or move a pin" aria-label="Select"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l7 16 2-7 7-2Z"/></svg></button>
+      <button type="button" class="tb-btn tool" data-tool="pin" title="Pin" aria-label="Pin"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 17v5"/><path d="M9 10.8V4h6v6.8L17 14H7l2-3.2z"/></svg></button>
+      <button type="button" class="tb-btn tool" data-tool="draw" title="Draw" aria-label="Draw"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></button>
+      <button type="button" class="tb-btn tool" data-tool="highlight" title="Highlight" aria-label="Highlight"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16 4 4 16l-1 5 5-1L20 8z"/><path d="M14 6l4 4"/></svg></button>
+      <button type="button" class="tb-btn tool" data-tool="text" title="Text note" aria-label="Text note"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V4h16v3"/><path d="M12 4v16"/><path d="M8 20h8"/></svg></button>
+      <button type="button" class="tb-btn tool" data-tool="arrow" title="Arrow" aria-label="Arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5"/><path d="M9 5h10v10"/></svg></button>
+      <button type="button" class="tb-btn tool" data-tool="shape" title="Shape" aria-label="Shape"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/></svg></button>
+      <label class="tb-color" title="Color"><input type="color" id="markColor" value="#ff2d55" aria-label="Markup color"></label>
+      <button type="button" id="markUndo" class="tb-btn" title="Undo" aria-label="Undo"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7v6h6"/><path d="M3 13a9 9 0 1 0 2-6"/></svg></button>
+      <button type="button" id="markRedo" class="tb-btn" title="Redo" aria-label="Redo"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 7v6h-6"/><path d="M21 13a9 9 0 1 1-2-6"/></svg></button>
+      <button type="button" id="markClear" class="tb-btn" title="Clear marks" aria-label="Clear marks"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/></svg></button>
+      <button type="button" id="markSave" class="tb-btn primary-tb" title="Save a marked copy. The original stays unchanged." aria-label="Save marked copy"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><path d="M17 21v-8H7v8"/><path d="M7 3v5h8"/></svg></button>
+    </div>
+    <button type="button" id="viewKeep" class="tb-btn" title="Keep at top (pin in the file list)" aria-label="Keep at top"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 17v5"/><path d="m9 11 3 3 3-3"/><path d="M12 3v11"/></svg></button>
+
+    <span class="grow"></span>
+    <button type="button" id="viewMore" class="tb-btn view-more-btn" title="More" aria-label="More"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="12" cy="19" r="1"/></svg></button>
+  </div>
+  <div id="viewMoreMenu" class="view-more-menu hidden" hidden></div>
+  <div class="view-main">
+  <div class="view-stages"><div id="viewImage" class="view-stage hidden">
+    <div class="toolbar">
+      <span class="lbl">Pin:</span>
+      <button data-tool="select" class="tool on" title="Select / move" type="button">&#9995; Select</button>
+      <button data-tool="arrow" class="tool" title="Arrow" type="button">&#10148; Arrow</button>
+      <button data-tool="circle" class="tool" title="Circle" type="button">&#9711; Circle</button>
+      <button data-tool="square" class="tool" title="Square" type="button">&#9634; Square</button>
+      <span class="sep"></span>
+      <label><input type="radio" name="style" value="clear" checked> Clear</label>
+      <label><input type="radio" name="style" value="opaque"> Opaque</label>
+      <input type="color" id="color" value="#ff2d55" title="Pin colour">
+      <span class="sep"></span>
+      <select id="verSel" title="Image version"></select>
+      <label class="addimg small">New version<input type="file" id="verIn" accept="image/*" hidden></label>
+      <span class="sep"></span>
+      <label class="cloud" title="Default OFF. When off, Claude and Gemini never receive this image."><input type="checkbox" id="cloudOk"> OK to send to cloud AI</label>
+      <span class="grow"></span>
+      <button id="saveBtn" class="primary" type="button">Save pins &rarr; marked copy</button>
+    </div>
+    <div class="view-body">
+      <div class="img-wrap" id="imgWrap">
+        <img id="mainImg" alt="">
+        <svg id="overlay"></svg>
+      </div>
+      <div class="view-side">
+        <div id="markedInfo"></div>
+        <div id="pinList"></div>
+      </div>
+    </div>
+  </div>
+    <div id="viewDoc" class="view-stage hidden">
+    <div class="doc-wrap">
+      <div id="docPane" class="doc-pane"></div>
+      <canvas id="docOverlay" class="doc-overlay" width="1" height="1" aria-hidden="true"></canvas>
+    </div>
+  </div>
+  </div>
+  <aside class="view-work" id="viewWork">
+    <h3>Project files</h3>
+    <div class="work-files" id="workFiles"></div>
+    <div class="work-actions">
+      <a class="btn" id="workOpenApp" href="#" target="_blank" rel="noopener" title="Open in app"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg><span class="btn-lab">Open in app</span></a>
+      <a class="btn" id="workOpenFolder" href="#" target="_blank" rel="noopener" title="Open folder"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"/></svg><span class="btn-lab">Open folder</span></a>
+      <button type="button" id="workFeed" title="Team Feed" class="owner-hide" hidden><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/><path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1"/></svg><span class="btn-lab">Team Feed</span></button>
+      <button type="button" id="workInbox" title="Owner Inbox" class="owner-hide" hidden><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg><span class="btn-lab">Inbox</span></button>
+      <div class="work-props" id="workProps"></div>
+
+    </div>
+  </aside>
+  </div>
+  <button type="button" id="viewPrev" class="view-nav prev" title="Previous"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+  <button type="button" id="viewNext" class="view-nav next" title="Next"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+</div>
+
+<div id="toast"></div>
+<div id="reloadNote" class="reload-note hidden" role="status"><span>Updated. Click to reload.</span><button type="button" id="reloadNoteBtn">Reload</button></div>
+<script src="/static/demo.js?v=1.8.11"></script>
+<script src="/static/app.js?v=1.8.11"></script>
+
+</body>
+</html>

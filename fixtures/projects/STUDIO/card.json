@@ -1,0 +1,23 @@
+{
+ "card": {
+  "pid": "STUDIO",
+  "title": "Studio Booking Tool",
+  "type": "Web app",
+  "status": "Queued",
+  "owner": "QTessa",
+  "summary": "Simple booking calendar for a small creative studio: rooms, time slots and reminder emails. Starts after Aurora ships.",
+  "proposal_only": false,
+  "reviewing": "",
+  "linked_to": "",
+  "linked_proposal": "",
+  "summary_short": "Simple booking calendar for a small creative studio: rooms, time slots and reminder emails. Starts after Aurora ships.",
+  "image_count": 0,
+  "message_count": 0,
+  "updated": "2026-11-28T21:00:00-06:00",
+  "linked_proposals": [],
+  "open": true,
+  "folder": "Team/Projects/STUDIO",
+  "folder_url": "/open?path=Team/Projects/STUDIO"
+ },
+ "images": []
+}

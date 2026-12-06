@@ -1,0 +1,24 @@
+{
+ "card": {
+  "pid": "DESK",
+  "title": "Desk Setup Shopping List",
+  "type": "Shopping",
+  "status": "Waiting on review",
+  "owner": "QTessa",
+  "summary": "Sample shopping list for a compact demo workstation.",
+  "proposal_only": false,
+  "reviewing": "",
+  "linked_to": "",
+  "linked_proposal": "",
+  "kind": "Shopping",
+  "summary_short": "Sample shopping list for a compact demo workstation.",
+  "image_count": 0,
+  "message_count": 0,
+  "updated": "2026-11-29T13:48:00-06:00",
+  "linked_proposals": [],
+  "open": true,
+  "folder": "Team/Projects/DESK",
+  "folder_url": "/open?path=Team/Projects/DESK"
+ },
+ "images": []
+}

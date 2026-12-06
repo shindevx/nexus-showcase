@@ -1,0 +1,23 @@
+{
+ "id": "img-0002",
+ "project": "AURORA",
+ "created": "2026-12-05T23:26:02-06:00",
+ "caption": "aurora-mint-theme.png",
+ "cloud_ok": false,
+ "current": 1,
+ "versions": [
+  {
+   "v": 1,
+   "file": "img-0002-v1.png",
+   "sha256": "4a6152477d23f3a9dbd77b084292a2412bccab4e0f8be3f299b98bde2e677309",
+   "width": 1280,
+   "height": 800,
+   "bytes": 35108,
+   "source": "file",
+   "original_name": "aurora-mint-theme.png",
+   "created": "2026-12-05T23:26:02-06:00",
+   "pins": [],
+   "marked": []
+  }
+ ]
+}

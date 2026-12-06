@@ -1,0 +1,36 @@
+{
+ "card": {
+  "pid": "TRAIL",
+  "title": "Trailhead Finder",
+  "type": "Web app",
+  "status": "Proposal ready",
+  "owner": "Gemini",
+  "summary": "Map-based trail finder with difficulty filters and saved hikes. The data source proposal is drafted and needs a choice.",
+  "proposal_only": false,
+  "reviewing": "",
+  "linked_to": "",
+  "linked_proposal": "",
+  "summary_short": "Map-based trail finder with difficulty filters and saved hikes. The data source proposal is drafted and needs a choice.",
+  "image_count": 0,
+  "message_count": 2,
+  "updated": "2026-11-30T06:36:00-06:00",
+  "linked_proposals": [
+   {
+    "primary": "TRAIL",
+    "projects": [
+     "TRAIL"
+    ],
+    "file": "2026-11-24 Trailhead Data Sources (proposal).md",
+    "title": "Trailhead Data Sources",
+    "status": "PROPOSAL",
+    "path": "Team/Proposals/2026-11-24 Trailhead Data Sources (proposal).md",
+    "orphan_pid": null,
+    "earlier_copies": 0
+   }
+  ],
+  "open": true,
+  "folder": "Team/Projects/TRAIL",
+  "folder_url": "/open?path=Team/Projects/TRAIL"
+ },
+ "images": []
+}

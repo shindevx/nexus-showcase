@@ -1,0 +1,37 @@
+[
+ {
+  "id": "m-acdae5bf5d",
+  "ts": "2026-11-30T23:24:00-06:00",
+  "author": "claude",
+  "kind": "message",
+  "text": "Onboarding mock is up: three screens plus the pantry import step.",
+  "reply_to": null,
+  "mentions": [],
+  "pin_refs": [],
+  "seq": 0
+ },
+ {
+  "id": "m-8f5be06cea",
+  "ts": "2026-12-01T00:01:00-06:00",
+  "author": "owner",
+  "kind": "message",
+  "text": "Love the big Next button. @gemini can you try a warmer palette?",
+  "reply_to": null,
+  "mentions": [
+   "gemini"
+  ],
+  "pin_refs": [],
+  "seq": 1
+ },
+ {
+  "id": "m-d107ac926d",
+  "ts": "2026-12-01T00:38:00-06:00",
+  "author": "gemini",
+  "kind": "message",
+  "text": "Warmer palette variant attached to the proposal.",
+  "reply_to": null,
+  "mentions": [],
+  "pin_refs": [],
+  "seq": 2
+ }
+]

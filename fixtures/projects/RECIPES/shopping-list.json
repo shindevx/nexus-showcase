@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "items": [],
+ "counts": {
+  "to-buy": 0,
+  "bought": 0,
+  "dropped": 0
+ },
+ "legacy": false,
+ "empty": true
+}

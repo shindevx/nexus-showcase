@@ -1,0 +1,76 @@
+{
+ "ok": true,
+ "items": [
+  {
+   "id": "s-001",
+   "item": "Monitor arm",
+   "qty": 1,
+   "model": "Dual-arm gas spring",
+   "store": "Sample Store",
+   "url": "",
+   "price": 89.99,
+   "price_text": "$89.99",
+   "for": "Demo workstation",
+   "status": "to-buy",
+   "added": "2026-11-20T09:00:00-06:00",
+   "updated": "2026-11-20T09:00:00-06:00",
+   "by": "tessa",
+   "note": ""
+  },
+  {
+   "id": "s-002",
+   "item": "USB-C dock",
+   "qty": 1,
+   "model": "8-in-1 hub",
+   "store": "Sample Store",
+   "url": "",
+   "price": 45.5,
+   "price_text": "$45.50",
+   "for": "Demo workstation",
+   "status": "to-buy",
+   "added": "2026-11-20T09:00:00-06:00",
+   "updated": "2026-11-20T09:00:00-06:00",
+   "by": "tessa",
+   "note": ""
+  },
+  {
+   "id": "s-003",
+   "item": "Desk mat",
+   "qty": 1,
+   "model": "90 x 40 cm felt",
+   "store": "Sample Store",
+   "url": "",
+   "price": 24.0,
+   "price_text": "$24.00",
+   "for": "Demo workstation",
+   "status": "to-buy",
+   "added": "2026-11-20T09:00:00-06:00",
+   "updated": "2026-11-20T09:00:00-06:00",
+   "by": "tessa",
+   "note": ""
+  },
+  {
+   "id": "s-004",
+   "item": "LED light bar",
+   "qty": 1,
+   "model": "Screen-top lamp",
+   "store": "Sample Store",
+   "url": "",
+   "price": 39.95,
+   "price_text": "$39.95",
+   "for": "Demo workstation",
+   "status": "to-buy",
+   "added": "2026-11-20T09:00:00-06:00",
+   "updated": "2026-11-20T09:00:00-06:00",
+   "by": "tessa",
+   "note": ""
+  }
+ ],
+ "counts": {
+  "to-buy": 4,
+  "bought": 0,
+  "dropped": 0
+ },
+ "legacy": false,
+ "empty": false
+}

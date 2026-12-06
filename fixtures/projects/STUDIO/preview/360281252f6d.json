@@ -1,0 +1,8 @@
+{
+ "kind": "md",
+ "name": "STUDIO.md",
+ "sha256": "616e9541d4ceca852d480a2333c9542eef258c6ab11a7dbc14b63621e0d75c4b",
+ "html": "<h1>STUDIO: Studio Booking Tool</h1>\n<p>Type: Web app Status: Queued Owner: QTessa</p>\n<p>Simple booking calendar for a small creative studio: rooms, time slots and reminder emails. Starts after Aurora ships.</p>",
+ "bytes": 194,
+ "shopping": false
+}

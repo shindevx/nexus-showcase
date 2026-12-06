@@ -1,0 +1,23 @@
+{
+ "id": "img-0001",
+ "project": "PIXEL",
+ "created": "2026-12-05T23:26:02-06:00",
+ "caption": "gallery-masonry.png",
+ "cloud_ok": false,
+ "current": 1,
+ "versions": [
+  {
+   "v": 1,
+   "file": "img-0001-v1.png",
+   "sha256": "2a24e4f7457cf2723cf94308453b49f5580134bc99c6ac4e3a3d60d738bad328",
+   "width": 1280,
+   "height": 800,
+   "bytes": 14423,
+   "source": "file",
+   "original_name": "gallery-masonry.png",
+   "created": "2026-12-05T23:26:02-06:00",
+   "pins": [],
+   "marked": []
+  }
+ ]
+}

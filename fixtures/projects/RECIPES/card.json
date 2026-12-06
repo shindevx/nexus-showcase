@@ -1,0 +1,61 @@
+{
+ "card": {
+  "pid": "RECIPES",
+  "title": "Pocket Recipes App",
+  "type": "Mobile app",
+  "status": "Waiting on review",
+  "owner": "Claude",
+  "summary": "Offline-first recipe keeper with a pantry list, timers and a big-text cooking mode. Onboarding screens are mocked and waiting for feedback.",
+  "proposal_only": false,
+  "reviewing": "",
+  "linked_to": "",
+  "linked_proposal": "",
+  "summary_short": "Offline-first recipe keeper with a pantry list, timers and a big-text cooking mode. Onboarding screens are mocked and waiting for feedback.",
+  "image_count": 1,
+  "message_count": 3,
+  "updated": "2026-11-30T23:24:00-06:00",
+  "linked_proposals": [
+   {
+    "primary": "RECIPES",
+    "projects": [
+     "RECIPES",
+     "FOCUS"
+    ],
+    "file": "2026-11-25 Recipes Onboarding Flow (proposal).md",
+    "title": "Recipes Onboarding Flow",
+    "status": "PROPOSAL",
+    "path": "Team/Proposals/2026-11-25 Recipes Onboarding Flow (proposal).md",
+    "orphan_pid": null,
+    "earlier_copies": 0
+   }
+  ],
+  "open": true,
+  "folder": "Team/Projects/RECIPES",
+  "folder_url": "/open?path=Team/Projects/RECIPES"
+ },
+ "images": [
+  {
+   "id": "img-0001",
+   "project": "RECIPES",
+   "created": "2026-12-05T23:26:02-06:00",
+   "caption": "onboarding-screens.png",
+   "cloud_ok": false,
+   "current": 1,
+   "versions": [
+    {
+     "v": 1,
+     "file": "img-0001-v1.png",
+     "sha256": "2a9a695b1c06b17e814f37112200665998f507a48f981bb7d4191ef7b65c2f67",
+     "width": 1280,
+     "height": 800,
+     "bytes": 24650,
+     "source": "file",
+     "original_name": "onboarding-screens.png",
+     "created": "2026-12-05T23:26:02-06:00",
+     "pins": [],
+     "marked": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "kind": "md",
+ "name": "RECIPES.md",
+ "sha256": "bfa7269aa5cd98b296cdb625f88a0dae208eb0a607d198a6da6090bb68bd590d",
+ "html": "<h1>RECIPES: Pocket Recipes App</h1>\n<p>Type: Mobile app Status: Waiting on review Owner: Claude</p>\n<p>Offline-first recipe keeper with a pantry list, timers and a big-text cooking mode. Onboarding screens are mocked and waiting for feedback.</p>",
+ "bytes": 229,
+ "shopping": false
+}

@@ -1,0 +1,24 @@
+[
+ {
+  "id": "m-c3daaacc63",
+  "ts": "2026-11-26T01:48:00-06:00",
+  "author": "tessa",
+  "kind": "message",
+  "text": "Search index is at 70%. Prefix search works; backlinks next.",
+  "reply_to": null,
+  "mentions": [],
+  "pin_refs": [],
+  "seq": 0
+ },
+ {
+  "id": "m-b1dbf8a387",
+  "ts": "2026-11-26T02:25:00-06:00",
+  "author": "qwen",
+  "kind": "message",
+  "text": "Local test: 5,000 notes searched in 38 ms.",
+  "reply_to": null,
+  "mentions": [],
+  "pin_refs": [],
+  "seq": 1
+ }
+]

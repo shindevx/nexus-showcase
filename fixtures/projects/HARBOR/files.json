@@ -1,0 +1,31 @@
+{
+ "files": [
+  {
+   "kind": "md",
+   "name": "HARBOR.md",
+   "rel": "HARBOR.md",
+   "bytes": 159,
+   "mtime": "2026-11-26T01:48:00-06:00",
+   "sha256": "709def436fea0b9688767a6ef61bfdc06c45907f7f6dc4866f13021f3841e59b",
+   "thumb": "/fixtures/projects/HARBOR/thumbs/14a407a523fc.png",
+   "thumb_kind": "icon",
+   "open_url": "/open?demo=1",
+   "hidden": true,
+   "system": true
+  },
+  {
+   "kind": "md",
+   "name": "Harbor Notes Search Plan.md",
+   "rel": "Harbor Notes Search Plan.md",
+   "bytes": 162,
+   "mtime": "2026-11-26T01:48:00-06:00",
+   "sha256": "bfaa0207dd36b982249ab11790901e2f0bfaf1fd627a409bb8e85032c26a4db9",
+   "thumb": "/fixtures/projects/HARBOR/thumbs/99e4409a69d1.png",
+   "thumb_kind": "icon",
+   "open_url": "/open?demo=1",
+   "hidden": false,
+   "system": false
+  }
+ ],
+ "linked_proposals": []
+}

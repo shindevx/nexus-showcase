@@ -1,0 +1,8 @@
+{
+ "kind": "md",
+ "name": "Aurora Dashboard Layout v3 (proposal).md",
+ "sha256": "92ca41a88dff617044eab1e669f9820007a29084afc566b38d0f32e8941b58b5",
+ "html": "<h1>Aurora Dashboard Layout v3</h1>\n<p>Status: PROPOSAL</p>\n<h2>Goal</h2>\n<p>A balanced three-column dashboard: usage meters on top, project cards below, activity feed on the right.</p>\n<h2>Changes</h2>\n<ol><li>Even 16 px gaps between every card.</li><li>Matching card heights per row.</li><li>Rounded 14 px corners everywhere.</li><li>Theme picker moves into the header.</li></ol>\n<h2>Checks</h2>\n<ul><li>Rows line up on desktop and phone.</li><li>Contrast passes WCAG AA in every theme.</li></ul>",
+ "bytes": 412,
+ "shopping": false
+}

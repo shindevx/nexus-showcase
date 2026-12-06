@@ -1,0 +1,49 @@
+{
+ "card": {
+  "pid": "FOCUS",
+  "title": "Focus Timer Proposal",
+  "type": "Proposal",
+  "status": "Proposal",
+  "owner": "QTessa",
+  "summary": "Proposal-only card: a Pomodoro-style focus timer with ambient sounds and a daily summary.",
+  "proposal_only": true,
+  "reviewing": "",
+  "linked_to": "",
+  "linked_proposal": "",
+  "summary_short": "Proposal-only card: a Pomodoro-style focus timer with ambient sounds and a daily summary.",
+  "image_count": 0,
+  "message_count": 1,
+  "updated": "2026-11-30T11:24:00-06:00",
+  "linked_proposals": [
+   {
+    "primary": "FOCUS",
+    "projects": [
+     "FOCUS"
+    ],
+    "file": "2026-11-21 Focus Timer (proposal).md",
+    "title": "Focus Timer",
+    "status": "PROPOSAL",
+    "path": "Team/Proposals/2026-11-21 Focus Timer (proposal).md",
+    "orphan_pid": null,
+    "earlier_copies": 0
+   },
+   {
+    "primary": "RECIPES",
+    "projects": [
+     "RECIPES",
+     "FOCUS"
+    ],
+    "file": "2026-11-25 Recipes Onboarding Flow (proposal).md",
+    "title": "Recipes Onboarding Flow",
+    "status": "PROPOSAL",
+    "path": "Team/Proposals/2026-11-25 Recipes Onboarding Flow (proposal).md",
+    "orphan_pid": null,
+    "earlier_copies": 0
+   }
+  ],
+  "open": true,
+  "folder": "Team/Projects/FOCUS",
+  "folder_url": "/open?path=Team/Projects/FOCUS"
+ },
+ "images": []
+}

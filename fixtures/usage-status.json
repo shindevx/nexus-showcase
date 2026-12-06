@@ -1,0 +1,54 @@
+{
+ "ok": true,
+ "apps": {
+  "Claude": {
+   "plan": "Pro",
+   "status": "ok",
+   "read_at": "2026-12-01T12:00:00-06:00",
+   "limits": [
+    {
+     "name": "Current session",
+     "percent": 34.0,
+     "reset": "Resets 4:00 PM"
+    },
+    {
+     "name": "Weekly (all models)",
+     "percent": 61.0,
+     "reset": "Resets Thu 9:00 AM"
+    }
+   ]
+  },
+  "Gemini Neon (Antigravity)": {
+   "plan": "",
+   "status": "ok",
+   "read_at": "2026-12-01T12:00:00-06:00",
+   "limits": [
+    {
+     "name": "Daily requests",
+     "percent": 18.5,
+     "reset": "Resets 11:00 PM"
+    }
+   ]
+  },
+  "Grok Bot": {
+   "plan": "",
+   "status": "ok",
+   "read_at": "2026-12-01T12:00:00-06:00",
+   "limits": [
+    {
+     "name": "Monthly usage",
+     "percent": 47.2,
+     "reset": ""
+    }
+   ]
+  }
+ },
+ "last_run": "2026-12-01T12:00:00-06:00",
+ "last_run_status": "ok",
+ "last_skip": null,
+ "read_mode": "sample",
+ "grok_read_pending": false,
+ "running": false,
+ "service": "ok",
+ "locked": false
+}

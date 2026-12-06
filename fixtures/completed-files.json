@@ -1,0 +1,44 @@
+[
+ {
+  "kind": "file",
+  "pid": "NIMBUS",
+  "project_title": "Nimbus Weather Widget",
+  "name": "2026-11-18 Nimbus Icon Set (committed).md",
+  "title": "Nimbus Icon Set",
+  "rel": "proposal:2026-11-18 Nimbus Icon Set (committed).md",
+  "status": "COMMITTED",
+  "board_status": "Committed",
+  "updated": "2026-11-28T04:12:00-06:00",
+  "summary": "From Nimbus Weather Widget",
+  "open_url": "/open?demo=1",
+  "thumb": "/api/projects/NIMBUS/thumb?rel=proposal%3A2026-11-18%20Nimbus%20Icon%20Set%20%28committed%29.md"
+ },
+ {
+  "kind": "file",
+  "pid": "BEACON",
+  "project_title": "Beacon Status Page",
+  "name": "Beacon Status Page (committed).md",
+  "title": "Beacon Status Page (committed).md",
+  "rel": "Beacon Status Page (committed).md",
+  "status": "Committed",
+  "board_status": "Committed",
+  "updated": "2026-11-22T13:48:00-06:00",
+  "summary": "From Beacon Status Page",
+  "open_url": "/open?demo=1",
+  "thumb": "/api/projects/BEACON/thumb?rel=Beacon%20Status%20Page%20%28committed%29.md"
+ },
+ {
+  "kind": "file",
+  "pid": "ORBIT",
+  "project_title": "Orbit Habit Tracker",
+  "name": "Orbit Habit Tracker v1 (committed).md",
+  "title": "Orbit Habit Tracker v1 (committed).md",
+  "rel": "Orbit Habit Tracker v1 (committed).md",
+  "status": "Committed",
+  "board_status": "Committed",
+  "updated": "2026-11-21T11:24:00-06:00",
+  "summary": "From Orbit Habit Tracker",
+  "open_url": "/open?demo=1",
+  "thumb": "/api/projects/ORBIT/thumb?rel=Orbit%20Habit%20Tracker%20v1%20%28committed%29.md"
+ }
+]

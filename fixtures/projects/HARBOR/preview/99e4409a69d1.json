@@ -1,0 +1,8 @@
+{
+ "kind": "md",
+ "name": "Harbor Notes Search Plan.md",
+ "sha256": "bfaa0207dd36b982249ab11790901e2f0bfaf1fd627a409bb8e85032c26a4db9",
+ "html": "<h1>Harbor Notes Search Plan</h1>\n<p>Status: ACTIVE</p>\n<p>Build a local full-text index with prefix search and backlink counts. Target: results in under 50 ms for 5,000 notes.</p>",
+ "bytes": 162,
+ "shopping": false
+}

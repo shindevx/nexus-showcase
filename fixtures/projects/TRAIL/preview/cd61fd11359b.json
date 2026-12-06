@@ -1,0 +1,8 @@
+{
+ "kind": "md",
+ "name": "TRAIL.md",
+ "sha256": "94ca43de79537fd584ad44f6c94e7b4ffcafa3b23fe8bc0e1145deabfefbff3f",
+ "html": "<h1>TRAIL: Trailhead Finder</h1>\n<p>Type: Web app Status: Proposal ready Owner: Gemini</p>\n<p>Map-based trail finder with difficulty filters and saved hikes. The data source proposal is drafted and needs a choice.</p>",
+ "bytes": 199,
+ "shopping": false
+}

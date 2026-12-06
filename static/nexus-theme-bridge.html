@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Nexus theme bridge</title>
+<style>html,body{margin:0;background:#0F1115}</style>
+</head><body>
+<script>
+(function () {
+  if (window.parent === window) return;
+  var last = "";
+  function send(d) {
+    var key = d.theme + "|" + (d.ver || 0);
+    if (key === last) return;
+    last = key;
+    try { window.parent.postMessage({ type: "nexus-theme", theme: d.theme, ver: d.ver || 0 }, "*"); } catch (e) {}
+  }
+  function poll() {
+    fetch("/api/theme", { cache: "no-store" }).then(function (r) { return r.json(); })
+      .then(function (d) { if (d && d.theme) send(d); }).catch(function () {});
+  }
+  poll();
+  setInterval(poll, 8000);
+})();
+</script>
+</body></html>

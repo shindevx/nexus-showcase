@@ -1,0 +1,94 @@
+{
+ "files": [
+  {
+   "kind": "image",
+   "id": "img-0001",
+   "name": "img-0001-v1.png",
+   "rel": "images/img-0001-v1.png",
+   "bytes": 18485,
+   "sha256": "e82a4daaff7547e9eee7b1f6ea94af09cfe5a98defd64891156b24986f1c53dc",
+   "thumb": "/fixtures/projects/NIMBUS/thumbs/bdd4c7a0765c.png",
+   "open_url": "/open?demo=1",
+   "width": 1280,
+   "height": 800,
+   "v": 1,
+   "mtime": "2026-11-28T04:12:00-06:00",
+   "hidden": false,
+   "system": false
+  },
+  {
+   "kind": "md",
+   "name": "NIMBUS.md",
+   "rel": "NIMBUS.md",
+   "bytes": 167,
+   "mtime": "2026-11-28T04:12:00-06:00",
+   "sha256": "7224874c0b03eb4a545db84c135ee3c5b517ae1b98abcda049c8ad374037a1ea",
+   "thumb": "/fixtures/projects/NIMBUS/thumbs/5d38d370c1d3.png",
+   "thumb_kind": "icon",
+   "open_url": "/open?demo=1",
+   "hidden": true,
+   "system": true
+  },
+  {
+   "kind": "md",
+   "name": "2026-11-18 Nimbus Icon Set (committed).md",
+   "rel": "proposal:2026-11-18 Nimbus Icon Set (committed).md",
+   "bytes": 83,
+   "mtime": "2026-11-20T09:00:00-06:00",
+   "sha256": "46b8b53037b7a3fa1c9c55cefc35e85b93b0b1db7a0411892f5b1ecadd56d7bc",
+   "thumb": "/fixtures/projects/NIMBUS/thumbs/4106b153cabd.png",
+   "thumb_kind": "icon",
+   "open_url": "/open?demo=1",
+   "linked": true,
+   "primary": "NIMBUS",
+   "status": "COMMITTED",
+   "title": "Nimbus Icon Set",
+   "hidden": false,
+   "system": false
+  },
+  {
+   "kind": "md",
+   "name": "2026-11-26 Shared Theme Tokens (proposal).md",
+   "rel": "proposal:2026-11-26 Shared Theme Tokens (proposal).md",
+   "bytes": 111,
+   "mtime": "2026-11-24T09:00:00-06:00",
+   "sha256": "5034be3a76d499b7854e7a3eeb60768ed3c008f5a98d58c6dc11e2a79657c21c",
+   "thumb": "/fixtures/projects/NIMBUS/thumbs/8597be46d579.png",
+   "thumb_kind": "icon",
+   "open_url": "/open?demo=1",
+   "linked": true,
+   "primary": "AURORA",
+   "status": "PROPOSAL",
+   "title": "Shared Theme Tokens",
+   "hidden": false,
+   "system": false
+  }
+ ],
+ "linked_proposals": [
+  {
+   "primary": "NIMBUS",
+   "projects": [
+    "NIMBUS"
+   ],
+   "file": "2026-11-18 Nimbus Icon Set (committed).md",
+   "title": "Nimbus Icon Set",
+   "status": "COMMITTED",
+   "path": "Team/Proposals/2026-11-18 Nimbus Icon Set (committed).md",
+   "orphan_pid": null,
+   "earlier_copies": 0
+  },
+  {
+   "primary": "AURORA",
+   "projects": [
+    "AURORA",
+    "NIMBUS"
+   ],
+   "file": "2026-11-26 Shared Theme Tokens (proposal).md",
+   "title": "Shared Theme Tokens",
+   "status": "PROPOSAL",
+   "path": "Team/Proposals/2026-11-26 Shared Theme Tokens (proposal).md",
+   "orphan_pid": null,
+   "earlier_copies": 0
+  }
+ ]
+}

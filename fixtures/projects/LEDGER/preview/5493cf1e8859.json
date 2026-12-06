@@ -1,0 +1,8 @@
+{
+ "kind": "md",
+ "name": "LEDGER.md",
+ "sha256": "6b81d0114d9b2f5a1dc694cda120edc51d5b3eaa473dcadc5540f0f6f5148658",
+ "html": "<h1>LEDGER: Ledger Lite</h1>\n<p>Type: Desktop tool Status: Paused Owner: Claude</p>\n<p>Tiny personal budgeting tool with categories and monthly charts, all on-device. Paused until the chart library choice is made.</p>",
+ "bytes": 199,
+ "shopping": false
+}

@@ -1,0 +1,73 @@
+{
+ "card": {
+  "pid": "NIMBUS",
+  "title": "Nimbus Weather Widget",
+  "type": "Widget",
+  "status": "Queued",
+  "owner": "Qwen (local)",
+  "summary": "Glanceable weather widget with hourly bars and a sunrise arc. Icons drafted locally.",
+  "proposal_only": false,
+  "reviewing": "",
+  "linked_to": "",
+  "linked_proposal": "",
+  "summary_short": "Glanceable weather widget with hourly bars and a sunrise arc. Icons drafted locally.",
+  "image_count": 1,
+  "message_count": 2,
+  "updated": "2026-11-28T04:12:00-06:00",
+  "linked_proposals": [
+   {
+    "primary": "NIMBUS",
+    "projects": [
+     "NIMBUS"
+    ],
+    "file": "2026-11-18 Nimbus Icon Set (committed).md",
+    "title": "Nimbus Icon Set",
+    "status": "COMMITTED",
+    "path": "Team/Proposals/2026-11-18 Nimbus Icon Set (committed).md",
+    "orphan_pid": null,
+    "earlier_copies": 0
+   },
+   {
+    "primary": "AURORA",
+    "projects": [
+     "AURORA",
+     "NIMBUS"
+    ],
+    "file": "2026-11-26 Shared Theme Tokens (proposal).md",
+    "title": "Shared Theme Tokens",
+    "status": "PROPOSAL",
+    "path": "Team/Proposals/2026-11-26 Shared Theme Tokens (proposal).md",
+    "orphan_pid": null,
+    "earlier_copies": 0
+   }
+  ],
+  "open": true,
+  "folder": "Team/Projects/NIMBUS",
+  "folder_url": "/open?path=Team/Projects/NIMBUS"
+ },
+ "images": [
+  {
+   "id": "img-0001",
+   "project": "NIMBUS",
+   "created": "2026-12-05T23:26:02-06:00",
+   "caption": "widget-hourly.png",
+   "cloud_ok": false,
+   "current": 1,
+   "versions": [
+    {
+     "v": 1,
+     "file": "img-0001-v1.png",
+     "sha256": "e82a4daaff7547e9eee7b1f6ea94af09cfe5a98defd64891156b24986f1c53dc",
+     "width": 1280,
+     "height": 800,
+     "bytes": 18485,
+     "source": "file",
+     "original_name": "widget-hourly.png",
+     "created": "2026-12-05T23:26:02-06:00",
+     "pins": [],
+     "marked": []
+    }
+   ]
+  }
+ ]
+}

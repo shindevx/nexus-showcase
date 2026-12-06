@@ -1,0 +1,32 @@
+{
+ "members": {
+  "tessa": {
+   "name": "QTessa",
+   "lane": "QT",
+   "cloud": false
+  },
+  "claude": {
+   "name": "Claude",
+   "lane": "CL",
+   "cloud": true
+  },
+  "gemini": {
+   "name": "Gemini",
+   "lane": "GM",
+   "cloud": true
+  },
+  "qwen": {
+   "name": "Qwen (local)",
+   "lane": "LOCAL",
+   "cloud": false
+  },
+  "owner": {
+   "name": "You",
+   "lane": "YOU",
+   "cloud": false
+  }
+ },
+ "forward_mentions_to_team_inbox": false,
+ "version": "1.8.11",
+ "app": "QTessa Nexus"
+}

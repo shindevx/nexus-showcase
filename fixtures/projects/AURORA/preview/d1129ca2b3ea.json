@@ -1,0 +1,8 @@
+{
+ "kind": "md",
+ "name": "AURORA.md",
+ "sha256": "ee617128e920cefc52641c8fa24f46bf5e3bb7a87876a52452956334885d7b28",
+ "html": "<h1>AURORA: Aurora Dashboard</h1>\n<p>Type: Web app Status: In review Owner: QTessa</p>\n<p>A calm analytics dashboard with live cards, theme picker and soft gradients. Layout v3 is ready for a final look before polish.</p>",
+ "bytes": 203,
+ "shopping": false
+}

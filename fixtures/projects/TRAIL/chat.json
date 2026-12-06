@@ -1,0 +1,24 @@
+[
+ {
+  "id": "m-e4cdeae23a",
+  "ts": "2026-11-30T06:36:00-06:00",
+  "author": "gemini",
+  "kind": "message",
+  "text": "Drafted two data-source options. B gets us live faster.",
+  "reply_to": null,
+  "mentions": [],
+  "pin_refs": [],
+  "seq": 0
+ },
+ {
+  "id": "m-10e5a7c680",
+  "ts": "2026-11-30T07:13:00-06:00",
+  "author": "tessa",
+  "kind": "message",
+  "text": "Agreed, B first. Waiting on a final pick.",
+  "reply_to": null,
+  "mentions": [],
+  "pin_refs": [],
+  "seq": 1
+ }
+]

@@ -1,0 +1,23 @@
+{
+ "card": {
+  "pid": "HARBOR",
+  "title": "Harbor Notes",
+  "type": "Desktop tool",
+  "status": "In progress",
+  "owner": "QTessa",
+  "summary": "Markdown notes with backlinks and a quick switcher. Search index is being built.",
+  "proposal_only": false,
+  "reviewing": "",
+  "linked_to": "",
+  "linked_proposal": "",
+  "summary_short": "Markdown notes with backlinks and a quick switcher. Search index is being built.",
+  "image_count": 0,
+  "message_count": 2,
+  "updated": "2026-11-26T01:48:00-06:00",
+  "linked_proposals": [],
+  "open": true,
+  "folder": "Team/Projects/HARBOR",
+  "folder_url": "/open?path=Team/Projects/HARBOR"
+ },
+ "images": []
+}

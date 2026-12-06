@@ -1,0 +1,152 @@
+{
+ "$schema": "https://openapi.vercel.sh/vercel.json",
+ "framework": null,
+ "buildCommand": null,
+ "outputDirectory": ".",
+ "cleanUrls": false,
+ "trailingSlash": false,
+ "rewrites": [
+  {
+   "source": "/api/config",
+   "destination": "/fixtures/config.json"
+  },
+  {
+   "source": "/api/theme",
+   "destination": "/fixtures/theme.json"
+  },
+  {
+   "source": "/api/board-rev",
+   "destination": "/fixtures/board-rev.json"
+  },
+  {
+   "source": "/api/reload-gen",
+   "destination": "/fixtures/reload-gen.json"
+  },
+  {
+   "source": "/api/health",
+   "destination": "/fixtures/health.json"
+  },
+  {
+   "source": "/api/projects",
+   "destination": "/fixtures/projects.json"
+  },
+  {
+   "source": "/api/completed-files",
+   "destination": "/fixtures/completed-files.json"
+  },
+  {
+   "source": "/api/board-files",
+   "destination": "/fixtures/board-files.json"
+  },
+  {
+   "source": "/api/card-order",
+   "destination": "/fixtures/card-order.json"
+  },
+  {
+   "source": "/api/usage",
+   "destination": "/fixtures/usage.json"
+  },
+  {
+   "source": "/api/usage/status",
+   "destination": "/fixtures/usage-status.json"
+  },
+  {
+   "source": "/api/feed",
+   "destination": "/fixtures/feed.json"
+  },
+  {
+   "source": "/api/feed/unread",
+   "destination": "/fixtures/feed-unread.json"
+  },
+  {
+   "source": "/api/board-stream",
+   "destination": "/fixtures/board-stream.txt"
+  },
+  {
+   "source": "/api/projects/:pid/chat",
+   "destination": "/fixtures/projects/:pid/chat.json"
+  },
+  {
+   "source": "/api/projects/:pid/file-flags",
+   "destination": "/fixtures/projects/:pid/file-flags.json"
+  },
+  {
+   "source": "/api/projects/:pid/shopping-list",
+   "destination": "/fixtures/projects/:pid/shopping-list.json"
+  },
+  {
+   "source": "/api/projects/:pid/files",
+   "destination": "/fixtures/projects/:pid/files.json"
+  },
+  {
+   "source": "/api/projects/:pid/images/:img/file",
+   "destination": "/fixtures/projects/:pid/images/:img.png"
+  },
+  {
+   "source": "/api/projects/:pid/images/:img",
+   "destination": "/fixtures/projects/:pid/images/:img.json"
+  },
+  {
+   "source": "/api/projects/:pid/marked/:name",
+   "destination": "/fixtures/projects/:pid/marked/:name"
+  },
+  {
+   "source": "/api/projects/:pid",
+   "destination": "/fixtures/projects/:pid/card.json"
+  },
+  {
+   "source": "/open",
+   "destination": "/demo-notice.html"
+  },
+  {
+   "source": "/reader",
+   "destination": "/demo-notice.html"
+  },
+  {
+   "source": "/reader/",
+   "destination": "/demo-notice.html"
+  }
+ ],
+ "headers": [
+  {
+   "source": "/api/board-stream",
+   "headers": [
+    {
+     "key": "Content-Type",
+     "value": "text/event-stream; charset=utf-8"
+    },
+    {
+     "key": "Cache-Control",
+     "value": "no-store"
+    }
+   ]
+  },
+  {
+   "source": "/fixtures/board-stream.txt",
+   "headers": [
+    {
+     "key": "Content-Type",
+     "value": "text/event-stream; charset=utf-8"
+    }
+   ]
+  },
+  {
+   "source": "/api/(.*)",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "no-store"
+    }
+   ]
+  },
+  {
+   "source": "/(.*)",
+   "headers": [
+    {
+     "key": "X-Robots-Tag",
+     "value": "noindex, nofollow"
+    }
+   ]
+  }
+ ]
+}

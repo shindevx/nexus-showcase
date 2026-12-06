@@ -1,0 +1,8 @@
+{
+ "kind": "md",
+ "name": "FOCUS.md",
+ "sha256": "b2d95148ab4c76d85ff0d5424331682a051593e91e8fca3cd052c5121019b1bd",
+ "html": "<h1>FOCUS: Focus Timer Proposal</h1>\n<p>Type: Proposal Status: Proposal Owner: QTessa</p>\n<p>Proposal-only card: a Pomodoro-style focus timer with ambient sounds and a daily summary.</p>",
+ "bytes": 168,
+ "shopping": false
+}

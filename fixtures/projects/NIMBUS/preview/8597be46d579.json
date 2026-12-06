@@ -1,0 +1,8 @@
+{
+ "kind": "md",
+ "name": "2026-11-26 Shared Theme Tokens (proposal).md",
+ "sha256": "5034be3a76d499b7854e7a3eeb60768ed3c008f5a98d58c6dc11e2a79657c21c",
+ "html": "<h1>Shared Theme Tokens</h1>\n<p>Status: PROPOSAL</p>\n<p>One token file for accent, meter and status colors used by every app.</p>",
+ "bytes": 111,
+ "shopping": false
+}
