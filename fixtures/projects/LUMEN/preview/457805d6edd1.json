@@ -1,0 +1,8 @@
+{
+ "kind": "md",
+ "name": "LUMEN.md",
+ "sha256": "1e3543705fd496bedd30278cc954e66b7c898556944b8cde52cbd90276570cd4",
+ "html": "<h1>LUMEN: Lumen Reading Light</h1>\n<p>Type: Widget Status: Paused Owner: QTessa</p>\n<p>Warm screen tint widget that follows sunset times for evening reading. Paused while color presets are tuned.</p>",
+ "bytes": 182,
+ "shopping": false
+}

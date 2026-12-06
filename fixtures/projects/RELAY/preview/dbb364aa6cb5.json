@@ -1,0 +1,8 @@
+{
+ "kind": "md",
+ "name": "RELAY.md",
+ "sha256": "0ac9d11fd0eb0f38bfe810f33640e970d22bf037b8aca28610246b15fec78186",
+ "html": "<h1>RELAY: Relay Email Digest</h1>\n<p>Type: Desktop tool Status: Paused Owner: Claude</p>\n<p>Turns a busy inbox into one short daily digest with grouped senders. Paused until the grouping rules are settled.</p>",
+ "bytes": 192,
+ "shopping": false
+}

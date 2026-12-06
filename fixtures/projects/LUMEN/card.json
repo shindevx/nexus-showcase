@@ -1,0 +1,24 @@
+{
+ "card": {
+  "pid": "LUMEN",
+  "title": "Lumen Reading Light",
+  "type": "Widget",
+  "status": "Paused",
+  "owner": "QTessa",
+  "summary": "Warm screen tint widget that follows sunset times for evening reading. Paused while color presets are tuned.",
+  "proposal_only": false,
+  "reviewing": "",
+  "linked_to": "",
+  "linked_proposal": "",
+  "summary_short": "Warm screen tint widget that follows sunset times for evening reading. Paused while color presets are tuned.",
+  "image_count": 0,
+  "message_count": 0,
+  "updated": "2026-11-20T20:00:00-06:00",
+  "linked_proposals": [],
+  "open": true,
+  "card_type": "project",
+  "folder": "Team/Projects/LUMEN",
+  "folder_url": "/open?path=Team/Projects/LUMEN"
+ },
+ "images": []
+}

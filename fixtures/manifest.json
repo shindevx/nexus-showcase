@@ -28,7 +28,16 @@
   "BEACON|BEACON.md": "fixtures/projects/BEACON/preview/ff223ac25332.json",
   "BEACON|Beacon Status Page (committed).md": "fixtures/projects/BEACON/preview/a5191f4d681b.json",
   "ORBIT|ORBIT.md": "fixtures/projects/ORBIT/preview/b6197094e1d5.json",
-  "ORBIT|Orbit Habit Tracker v1 (committed).md": "fixtures/projects/ORBIT/preview/3c5292d709bf.json"
+  "ORBIT|Orbit Habit Tracker v1 (committed).md": "fixtures/projects/ORBIT/preview/3c5292d709bf.json",
+  "MOSAIC|MOSAIC.md": "fixtures/projects/MOSAIC/preview/40ebdbda4156.json",
+  "TEMPO|TEMPO.md": "fixtures/projects/TEMPO/preview/c711a50f23a8.json",
+  "SPROUT|SPROUT.md": "fixtures/projects/SPROUT/preview/9abcf0160963.json",
+  "CANVAS|CANVAS.md": "fixtures/projects/CANVAS/preview/ee4d8ac071b9.json",
+  "RELAY|RELAY.md": "fixtures/projects/RELAY/preview/dbb364aa6cb5.json",
+  "ATLAS|ATLAS.md": "fixtures/projects/ATLAS/preview/e14b2e0ac618.json",
+  "MARBLE|MARBLE.md": "fixtures/projects/MARBLE/preview/f17399cf2073.json",
+  "SIGNAL|SIGNAL.md": "fixtures/projects/SIGNAL/preview/8e1a5272bdd1.json",
+  "LUMEN|LUMEN.md": "fixtures/projects/LUMEN/preview/457805d6edd1.json"
  },
  "meta": {
   "AURORA|images/img-0001-v1.png": "fixtures/projects/AURORA/meta/bdd4c7a0765c.json",
@@ -59,7 +68,16 @@
   "BEACON|BEACON.md": "fixtures/projects/BEACON/meta/ff223ac25332.json",
   "BEACON|Beacon Status Page (committed).md": "fixtures/projects/BEACON/meta/a5191f4d681b.json",
   "ORBIT|ORBIT.md": "fixtures/projects/ORBIT/meta/b6197094e1d5.json",
-  "ORBIT|Orbit Habit Tracker v1 (committed).md": "fixtures/projects/ORBIT/meta/3c5292d709bf.json"
+  "ORBIT|Orbit Habit Tracker v1 (committed).md": "fixtures/projects/ORBIT/meta/3c5292d709bf.json",
+  "MOSAIC|MOSAIC.md": "fixtures/projects/MOSAIC/meta/40ebdbda4156.json",
+  "TEMPO|TEMPO.md": "fixtures/projects/TEMPO/meta/c711a50f23a8.json",
+  "SPROUT|SPROUT.md": "fixtures/projects/SPROUT/meta/9abcf0160963.json",
+  "CANVAS|CANVAS.md": "fixtures/projects/CANVAS/meta/ee4d8ac071b9.json",
+  "RELAY|RELAY.md": "fixtures/projects/RELAY/meta/dbb364aa6cb5.json",
+  "ATLAS|ATLAS.md": "fixtures/projects/ATLAS/meta/e14b2e0ac618.json",
+  "MARBLE|MARBLE.md": "fixtures/projects/MARBLE/meta/f17399cf2073.json",
+  "SIGNAL|SIGNAL.md": "fixtures/projects/SIGNAL/meta/8e1a5272bdd1.json",
+  "LUMEN|LUMEN.md": "fixtures/projects/LUMEN/meta/457805d6edd1.json"
  },
  "thumb": {
   "HARBOR|HARBOR.md": "fixtures/projects/HARBOR/thumbs/14a407a523fc.png",
@@ -90,6 +108,15 @@
   "PIXEL|images/img-0001-v1.png": "fixtures/projects/PIXEL/thumbs/bdd4c7a0765c.png",
   "PIXEL|PIXEL.md": "fixtures/projects/PIXEL/thumbs/91e9e2976364.png",
   "ORBIT|ORBIT.md": "fixtures/projects/ORBIT/thumbs/b6197094e1d5.png",
-  "ORBIT|Orbit Habit Tracker v1 (committed).md": "fixtures/projects/ORBIT/thumbs/3c5292d709bf.png"
+  "ORBIT|Orbit Habit Tracker v1 (committed).md": "fixtures/projects/ORBIT/thumbs/3c5292d709bf.png",
+  "MOSAIC|MOSAIC.md": "fixtures/projects/MOSAIC/thumbs/40ebdbda4156.png",
+  "TEMPO|TEMPO.md": "fixtures/projects/TEMPO/thumbs/c711a50f23a8.png",
+  "SPROUT|SPROUT.md": "fixtures/projects/SPROUT/thumbs/9abcf0160963.png",
+  "CANVAS|CANVAS.md": "fixtures/projects/CANVAS/thumbs/ee4d8ac071b9.png",
+  "RELAY|RELAY.md": "fixtures/projects/RELAY/thumbs/dbb364aa6cb5.png",
+  "ATLAS|ATLAS.md": "fixtures/projects/ATLAS/thumbs/e14b2e0ac618.png",
+  "MARBLE|MARBLE.md": "fixtures/projects/MARBLE/thumbs/f17399cf2073.png",
+  "SIGNAL|SIGNAL.md": "fixtures/projects/SIGNAL/thumbs/8e1a5272bdd1.png",
+  "LUMEN|LUMEN.md": "fixtures/projects/LUMEN/thumbs/457805d6edd1.png"
  }
 }

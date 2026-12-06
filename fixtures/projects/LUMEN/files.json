@@ -1,0 +1,18 @@
+{
+ "files": [
+  {
+   "kind": "md",
+   "name": "LUMEN.md",
+   "rel": "LUMEN.md",
+   "bytes": 182,
+   "mtime": "2026-11-20T20:00:00-06:00",
+   "sha256": "1e3543705fd496bedd30278cc954e66b7c898556944b8cde52cbd90276570cd4",
+   "thumb": "fixtures/projects/LUMEN/thumbs/457805d6edd1.png",
+   "thumb_kind": "icon",
+   "open_url": "/open?demo=1",
+   "hidden": true,
+   "system": true
+  }
+ ],
+ "linked_proposals": []
+}

@@ -1,0 +1,8 @@
+{
+ "kind": "md",
+ "name": "CANVAS.md",
+ "sha256": "f61d8edac4ffc18950f44a094a6d8c2e6876afdb8c8967ac46278334533e5329",
+ "html": "<h1>CANVAS: Canvas Whiteboard</h1>\n<p>Type: Web app Status: Proposal ready Owner: QTessa</p>\n<p>Shared whiteboard with sticky notes, shapes and export to PNG. The sync approach is proposed and needs a decision.</p>",
+ "bytes": 196,
+ "shopping": false
+}

@@ -1,0 +1,18 @@
+{
+ "files": [
+  {
+   "kind": "md",
+   "name": "MOSAIC.md",
+   "rel": "MOSAIC.md",
+   "bytes": 186,
+   "mtime": "2026-11-29T10:15:00-06:00",
+   "sha256": "94fc3c6c6d071196fc3004e299b740c7e3714da63e620c1f07c3139627ff81c1",
+   "thumb": "fixtures/projects/MOSAIC/thumbs/40ebdbda4156.png",
+   "thumb_kind": "icon",
+   "open_url": "/open?demo=1",
+   "hidden": true,
+   "system": true
+  }
+ ],
+ "linked_proposals": []
+}

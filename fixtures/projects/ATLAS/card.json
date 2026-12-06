@@ -1,0 +1,24 @@
+{
+ "card": {
+  "pid": "ATLAS",
+  "title": "Atlas Map Notes",
+  "type": "Web app",
+  "status": "On hold",
+  "owner": "Gemini",
+  "summary": "Pin notes and photos to a map and browse them by place. On hold while the map tile source is reviewed.",
+  "proposal_only": false,
+  "reviewing": "",
+  "linked_to": "",
+  "linked_proposal": "",
+  "summary_short": "Pin notes and photos to a map and browse them by place. On hold while the map tile source is reviewed.",
+  "image_count": 0,
+  "message_count": 0,
+  "updated": "2026-11-23T14:10:00-06:00",
+  "linked_proposals": [],
+  "open": true,
+  "card_type": "project",
+  "folder": "Team/Projects/ATLAS",
+  "folder_url": "/open?path=Team/Projects/ATLAS"
+ },
+ "images": []
+}

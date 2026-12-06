@@ -1,0 +1,18 @@
+{
+ "files": [
+  {
+   "kind": "md",
+   "name": "MARBLE.md",
+   "rel": "MARBLE.md",
+   "bytes": 180,
+   "mtime": "2026-11-22T11:45:00-06:00",
+   "sha256": "39189ddf6321c826531ca58e7600c658a2ebd9d455568fc55ea2ea052c964f30",
+   "thumb": "fixtures/projects/MARBLE/thumbs/f17399cf2073.png",
+   "thumb_kind": "icon",
+   "open_url": "/open?demo=1",
+   "hidden": true,
+   "system": true
+  }
+ ],
+ "linked_proposals": []
+}

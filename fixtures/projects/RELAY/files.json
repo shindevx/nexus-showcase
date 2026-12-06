@@ -1,0 +1,18 @@
+{
+ "files": [
+  {
+   "kind": "md",
+   "name": "RELAY.md",
+   "rel": "RELAY.md",
+   "bytes": 192,
+   "mtime": "2026-11-24T09:20:00-06:00",
+   "sha256": "0ac9d11fd0eb0f38bfe810f33640e970d22bf037b8aca28610246b15fec78186",
+   "thumb": "fixtures/projects/RELAY/thumbs/dbb364aa6cb5.png",
+   "thumb_kind": "icon",
+   "open_url": "/open?demo=1",
+   "hidden": true,
+   "system": true
+  }
+ ],
+ "linked_proposals": []
+}

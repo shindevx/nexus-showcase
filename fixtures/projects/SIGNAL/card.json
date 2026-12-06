@@ -1,0 +1,24 @@
+{
+ "card": {
+  "pid": "SIGNAL",
+  "title": "Signal Uptime Monitor",
+  "type": "Web app",
+  "status": "On hold",
+  "owner": "Qwen (local)",
+  "summary": "Pings a list of sites and charts response times over 30 days. On hold until alert rules are defined.",
+  "proposal_only": false,
+  "reviewing": "",
+  "linked_to": "",
+  "linked_proposal": "",
+  "summary_short": "Pings a list of sites and charts response times over 30 days. On hold until alert rules are defined.",
+  "image_count": 0,
+  "message_count": 0,
+  "updated": "2026-11-21T17:25:00-06:00",
+  "linked_proposals": [],
+  "open": true,
+  "card_type": "project",
+  "folder": "Team/Projects/SIGNAL",
+  "folder_url": "/open?path=Team/Projects/SIGNAL"
+ },
+ "images": []
+}

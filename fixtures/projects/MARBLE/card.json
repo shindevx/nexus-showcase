@@ -1,0 +1,24 @@
+{
+ "card": {
+  "pid": "MARBLE",
+  "title": "Marble Markdown Editor",
+  "type": "Desktop tool",
+  "status": "Paused",
+  "owner": "QTessa",
+  "summary": "Distraction-free markdown editor with live preview and themes. Paused after the first prototype.",
+  "proposal_only": false,
+  "reviewing": "",
+  "linked_to": "",
+  "linked_proposal": "",
+  "summary_short": "Distraction-free markdown editor with live preview and themes. Paused after the first prototype.",
+  "image_count": 0,
+  "message_count": 0,
+  "updated": "2026-11-22T11:45:00-06:00",
+  "linked_proposals": [],
+  "open": true,
+  "card_type": "project",
+  "folder": "Team/Projects/MARBLE",
+  "folder_url": "/open?path=Team/Projects/MARBLE"
+ },
+ "images": []
+}

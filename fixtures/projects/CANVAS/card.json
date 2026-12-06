@@ -1,0 +1,24 @@
+{
+ "card": {
+  "pid": "CANVAS",
+  "title": "Canvas Whiteboard",
+  "type": "Web app",
+  "status": "Proposal ready",
+  "owner": "QTessa",
+  "summary": "Shared whiteboard with sticky notes, shapes and export to PNG. The sync approach is proposed and needs a decision.",
+  "proposal_only": false,
+  "reviewing": "",
+  "linked_to": "",
+  "linked_proposal": "",
+  "summary_short": "Shared whiteboard with sticky notes, shapes and export to PNG. The sync approach is proposed and needs a decision.",
+  "image_count": 0,
+  "message_count": 0,
+  "updated": "2026-11-28T13:30:00-06:00",
+  "linked_proposals": [],
+  "open": true,
+  "card_type": "project",
+  "folder": "Team/Projects/CANVAS",
+  "folder_url": "/open?path=Team/Projects/CANVAS"
+ },
+ "images": []
+}

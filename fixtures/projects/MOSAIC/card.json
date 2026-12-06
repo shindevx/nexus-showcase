@@ -1,0 +1,24 @@
+{
+ "card": {
+  "pid": "MOSAIC",
+  "title": "Mosaic Photo Grid",
+  "type": "Web app",
+  "status": "In progress",
+  "owner": "Gemini",
+  "summary": "Responsive photo grid with drag-to-reorder tiles and a lightbox. Layout engine is built; captions are next.",
+  "proposal_only": false,
+  "reviewing": "",
+  "linked_to": "",
+  "linked_proposal": "",
+  "summary_short": "Responsive photo grid with drag-to-reorder tiles and a lightbox. Layout engine is built; captions are next.",
+  "image_count": 0,
+  "message_count": 0,
+  "updated": "2026-11-29T10:15:00-06:00",
+  "linked_proposals": [],
+  "open": true,
+  "card_type": "project",
+  "folder": "Team/Projects/MOSAIC",
+  "folder_url": "/open?path=Team/Projects/MOSAIC"
+ },
+ "images": []
+}

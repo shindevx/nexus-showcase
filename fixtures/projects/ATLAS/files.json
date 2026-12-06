@@ -1,0 +1,18 @@
+{
+ "files": [
+  {
+   "kind": "md",
+   "name": "ATLAS.md",
+   "rel": "ATLAS.md",
+   "bytes": 174,
+   "mtime": "2026-11-23T14:10:00-06:00",
+   "sha256": "0051d7e149002573afec971a6d3351f78367234cd6342818950862ba064550f0",
+   "thumb": "fixtures/projects/ATLAS/thumbs/e14b2e0ac618.png",
+   "thumb_kind": "icon",
+   "open_url": "/open?demo=1",
+   "hidden": true,
+   "system": true
+  }
+ ],
+ "linked_proposals": []
+}

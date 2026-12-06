@@ -1,0 +1,8 @@
+{
+ "kind": "md",
+ "name": "MOSAIC.md",
+ "sha256": "94fc3c6c6d071196fc3004e299b740c7e3714da63e620c1f07c3139627ff81c1",
+ "html": "<h1>MOSAIC: Mosaic Photo Grid</h1>\n<p>Type: Web app Status: In progress Owner: Gemini</p>\n<p>Responsive photo grid with drag-to-reorder tiles and a lightbox. Layout engine is built; captions are next.</p>",
+ "bytes": 186,
+ "shopping": false
+}

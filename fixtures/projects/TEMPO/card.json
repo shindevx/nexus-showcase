@@ -1,0 +1,24 @@
+{
+ "card": {
+  "pid": "TEMPO",
+  "title": "Tempo Metronome",
+  "type": "Mobile app",
+  "status": "Queued",
+  "owner": "Qwen (local)",
+  "summary": "Simple metronome with tap tempo, accent patterns and a haptic click. Waiting for a free build slot.",
+  "proposal_only": false,
+  "reviewing": "",
+  "linked_to": "",
+  "linked_proposal": "",
+  "summary_short": "Simple metronome with tap tempo, accent patterns and a haptic click. Waiting for a free build slot.",
+  "image_count": 0,
+  "message_count": 0,
+  "updated": "2026-11-27T16:40:00-06:00",
+  "linked_proposals": [],
+  "open": true,
+  "card_type": "project",
+  "folder": "Team/Projects/TEMPO",
+  "folder_url": "/open?path=Team/Projects/TEMPO"
+ },
+ "images": []
+}

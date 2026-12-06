@@ -1,0 +1,24 @@
+{
+ "card": {
+  "pid": "RELAY",
+  "title": "Relay Email Digest",
+  "type": "Desktop tool",
+  "status": "Paused",
+  "owner": "Claude",
+  "summary": "Turns a busy inbox into one short daily digest with grouped senders. Paused until the grouping rules are settled.",
+  "proposal_only": false,
+  "reviewing": "",
+  "linked_to": "",
+  "linked_proposal": "",
+  "summary_short": "Turns a busy inbox into one short daily digest with grouped senders. Paused until the grouping rules are settled.",
+  "image_count": 0,
+  "message_count": 0,
+  "updated": "2026-11-24T09:20:00-06:00",
+  "linked_proposals": [],
+  "open": true,
+  "card_type": "project",
+  "folder": "Team/Projects/RELAY",
+  "folder_url": "/open?path=Team/Projects/RELAY"
+ },
+ "images": []
+}

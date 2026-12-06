@@ -1,0 +1,18 @@
+{
+ "files": [
+  {
+   "kind": "md",
+   "name": "SPROUT.md",
+   "rel": "SPROUT.md",
+   "bytes": 210,
+   "mtime": "2026-11-29T18:05:00-06:00",
+   "sha256": "aa6ad556fe3e4302405d6565c740f46edc617e456eed1376ef1d525ccbe303b9",
+   "thumb": "fixtures/projects/SPROUT/thumbs/9abcf0160963.png",
+   "thumb_kind": "icon",
+   "open_url": "/open?demo=1",
+   "hidden": true,
+   "system": true
+  }
+ ],
+ "linked_proposals": []
+}

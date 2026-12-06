@@ -1,0 +1,8 @@
+{
+ "kind": "md",
+ "name": "ATLAS.md",
+ "sha256": "0051d7e149002573afec971a6d3351f78367234cd6342818950862ba064550f0",
+ "html": "<h1>ATLAS: Atlas Map Notes</h1>\n<p>Type: Web app Status: On hold Owner: Gemini</p>\n<p>Pin notes and photos to a map and browse them by place. On hold while the map tile source is reviewed.</p>",
+ "bytes": 174,
+ "shopping": false
+}

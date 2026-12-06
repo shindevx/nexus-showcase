@@ -1,0 +1,18 @@
+{
+ "files": [
+  {
+   "kind": "md",
+   "name": "SIGNAL.md",
+   "rel": "SIGNAL.md",
+   "bytes": 185,
+   "mtime": "2026-11-21T17:25:00-06:00",
+   "sha256": "68261aa6dfb72712fe8f29bffbe5a48b5af56aac94e5e86a915e4e59e8aff61f",
+   "thumb": "fixtures/projects/SIGNAL/thumbs/8e1a5272bdd1.png",
+   "thumb_kind": "icon",
+   "open_url": "/open?demo=1",
+   "hidden": true,
+   "system": true
+  }
+ ],
+ "linked_proposals": []
+}
