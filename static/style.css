@@ -839,12 +839,14 @@ body.arranging #cards .card.compact{padding-bottom:44px}
   #cards.board3 > .bcol > .bcol-sb .bcol-sb-thumb:hover{opacity:1}
 }
 @media (min-width: 720px) and (max-width: 1919.98px){
-  #cards.card-grid.board3{grid-template-columns:minmax(524px,1fr) minmax(524px,1fr) minmax(268px,0.4fr)}
-  #cards.board3 .bcol-cards{grid-template-columns:repeat(2,240px);justify-content:center}
+  #cards.card-grid.board3{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(220px,0.4fr)}
+  #cards.board3 .bcol-cards{grid-template-columns:repeat(3,minmax(0,1fr));justify-content:stretch}
+  #cards.board3 > .bcol-done .bcol-cards{grid-template-columns:240px;justify-content:center}
+  #cards .card.compact{width:100%;max-width:none}
 }
-@media (min-width: 720px) and (max-width: 1403.98px){
-  #cards.card-grid.board3{grid-template-columns:minmax(268px,1fr) minmax(268px,1fr) minmax(268px,1fr)}
-  #cards.board3 .bcol-cards{grid-template-columns:240px;justify-content:center}
+@media (min-width: 720px) and (max-width: 1109.98px){
+  #cards.card-grid.board3{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(200px,0.4fr)}
+  #cards.board3 .bcol-cards{grid-template-columns:repeat(2,minmax(0,1fr));justify-content:stretch}
 }
 @media (max-width: 719.98px){
   #overview{display:block;overflow:auto;min-height:0;padding:12px 12px 24px}
@@ -1216,8 +1218,8 @@ html[data-theme="soothing-blue"] .usage-strip{
     --side:calc((100cqw - (var(--n) * 240px + (var(--n) - 1) * var(--proj-space))) / 2);
     padding:clamp(14px, var(--side), 24px) 0}
 }
-@media (min-width:720px) and (max-width:1919.98px){ #cards.board3 > .bcol{--n:2} #cards.board3 > .bcol-done{--n:1} }
-@media (min-width:720px) and (max-width:1403.98px){ #cards.board3 > .bcol,#cards.board3 > .bcol-done{--n:1} }
+@media (min-width:720px) and (max-width:1919.98px){ #cards.board3 > .bcol{--n:3} #cards.board3 > .bcol-done{--n:1} }
+@media (min-width:720px) and (max-width:1109.98px){ #cards.board3 > .bcol{--n:2} #cards.board3 > .bcol-done{--n:1} }
 @media (max-width:719.98px){
   #cards.card-grid.board3{row-gap:var(--proj-space);column-gap:var(--proj-space)}
   #cards.board3 > .bcol,#cards.board3 > .bcol:first-child,#cards.board3 > .bcol:last-child{padding:0;--n:1}
