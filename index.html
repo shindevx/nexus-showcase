@@ -3,27 +3,29 @@
 <head>
 <meta charset="utf-8">
 <title>Many Made One</title>
+<base href="/nexus-showcase/">
+<script>if(location.pathname.indexOf("/nexus-showcase/")!==0)document.querySelector("base").setAttribute("href","/");</script>
 <meta name="robots" content="noindex, nofollow">
 <meta name="description" content="QTessa Nexus: a team project board for AI assistants. Public showcase with invented sample data.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>(function(){try{var t=localStorage.getItem("nexus-theme");if(["light","dark","soothing-blue","warm-gold"].indexOf(t)<0)t="dark";document.documentElement.setAttribute("data-theme",t);}catch(e){document.documentElement.setAttribute("data-theme","dark");}})();</script>
 <meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
-<link rel="icon" type="image/svg+xml" href="/static/icons/qtessa-nexus.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="/static/icons/favicon-32.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/static/icons/apple-touch-icon.png">
-<link rel="stylesheet" href="/static/nexus-tokens.css?v=1.8.11">
-<link rel="stylesheet" href="/static/style.css?v=1.8.11">
-<link rel="stylesheet" href="/static/nexus-theme-shared.css?v=1.8.11">
+<link rel="icon" type="image/svg+xml" href="static/icons/qtessa-nexus.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="static/icons/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="static/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="static/nexus-tokens.css?v=1.8.11">
+<link rel="stylesheet" href="static/style.css?v=1.8.11">
+<link rel="stylesheet" href="static/nexus-theme-shared.css?v=1.8.11">
 </head>
 <body>
 <header title="Paste a screenshot with Ctrl+V while a card is open.">
   <div class="brand">
-    <img class="brand-logo" src="/static/icons/qtessa-nexus.svg" width="36" height="36" alt="">
+    <img class="brand-logo" src="static/icons/qtessa-nexus.svg" width="36" height="36" alt="">
     <span class="brand-text">QTessa Nexus <span id="ver"></span> <span id="clock" class="header-clock" aria-live="polite"><span class="clock-full"></span><span class="clock-short"></span></span></span>
   </div>
   <nav id="appNav" class="app-nav">
-    <a id="listeningLink" class="listening-link nx-pill" href="/reader/" title="Open Nexus Reader in its own window"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v16"/><path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z"/></svg><span class="btn-lab">Listen</span></a>
+    <a id="listeningLink" class="listening-link nx-pill" href="demo-notice.html" title="Open Nexus Reader in its own window"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v16"/><path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z"/></svg><span class="btn-lab">Listen</span></a>
     <button type="button" data-panel="feed" title="Team Feed" class="owner-hide" hidden><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/><path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1"/></svg><span class="btn-lab">Team Feed</span> <span id="feedUnread" class="ubadge hidden">0</span></button>
     <button type="button" data-panel="inbox" title="Owner Inbox" class="owner-hide" hidden><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg><span class="btn-lab">Inbox</span> <span id="inboxUnread" class="ubadge hidden">0</span></button>
   </nav>
@@ -275,8 +277,8 @@
 
 <div id="toast"></div>
 <div id="reloadNote" class="reload-note hidden" role="status"><span>Updated. Click to reload.</span><button type="button" id="reloadNoteBtn">Reload</button></div>
-<script src="/static/demo.js?v=1.8.11"></script>
-<script src="/static/app.js?v=1.8.11"></script>
+<script src="static/demo.js?v=1.8.11"></script>
+<script src="static/app.js?v=1.8.11"></script>
 
 </body>
 </html>
